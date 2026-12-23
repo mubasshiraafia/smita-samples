@@ -1,0 +1,631 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smita Chowdhury · Her Era</title>
+<meta name="description" content="Smita Chowdhury — host, emcee and entertainer. Sample portfolio design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4efe6;
+    --paper-2:#ebe4d7;
+    --ink:#141110;
+    --ink-2:#4f4740;
+    --red:#b3121f;
+    --red-on-dark:#ff6b6f;
+    --rule:#cfc5b4;
+    --serif:'Bodoni Moda','Noto Serif Bengali',Georgia,serif;
+    --sans:'Inter Tight','Noto Serif Bengali',system-ui,sans-serif;
+    --bn:'Noto Serif Bengali',serif;
+    --pad:clamp(1.1rem,4vw,3.5rem);
+    --max:1320px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 var(--sans);overflow-x:hidden}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  .bn{font-family:var(--bn);font-style:normal;letter-spacing:0}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+  .sc{font:600 .72rem/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+  .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem}
+  :focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+  /* ---------- top strip ---------- */
+  .strip{border-bottom:1px solid var(--ink)}
+  .strip .wrap{display:flex;justify-content:space-between;gap:1rem;padding-top:.7rem;padding-bottom:.7rem;flex-wrap:wrap}
+  .strip nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+  .strip a{text-decoration:none}
+  .strip a:hover{color:var(--red)}
+
+  /* ---------- cover ---------- */
+  .cover{position:relative;padding-top:clamp(1rem,2.5vw,2rem);padding-bottom:clamp(2rem,5vw,4rem)}
+  .masthead{
+    position:relative;z-index:2;margin:0;text-align:center;
+    font:900 clamp(5.4rem,21.5vw,19.5rem)/.78 var(--serif);
+    font-variation-settings:"opsz" 96;letter-spacing:-.045em;
+    color:var(--red);mix-blend-mode:multiply;
+    margin-bottom:-.24em;user-select:none;
+  }
+  .masthead small{display:block;font:600 clamp(.62rem,1vw,.78rem)/1 var(--sans);letter-spacing:.5em;color:var(--ink);mix-blend-mode:normal;margin:0 0 .9rem;text-transform:uppercase}
+  .cover-grid{display:grid;grid-template-columns:1fr minmax(280px,470px) 1fr;gap:clamp(1.2rem,3vw,3rem);align-items:end}
+  .cover-img{position:relative}
+  .cover-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%}
+  .cover-img .issue{position:absolute;right:-.6rem;bottom:1.2rem;z-index:3;background:var(--paper);padding:.5rem .7rem;border:1px solid var(--ink);transform:rotate(-3deg)}
+  .lines{display:flex;flex-direction:column;gap:clamp(1.4rem,3vw,2.4rem)}
+  .lines.left{text-align:right}
+  .line .k{color:var(--red);display:block;margin-bottom:.35rem}
+  .line h2,.line p.big{margin:0;font:italic 500 clamp(1.6rem,2.7vw,2.6rem)/1.02 var(--serif);letter-spacing:-.01em}
+  .line .huge{font:900 clamp(3rem,5.5vw,5.4rem)/.86 var(--serif);font-variation-settings:"opsz" 18;letter-spacing:-.03em;display:block}
+  .line p{margin:.45rem 0 0;font-size:.92rem;color:var(--ink-2);line-height:1.45}
+  .barcode{display:inline-flex;flex-direction:column;align-items:flex-start;gap:.3rem}
+  .barcode i{display:block;width:150px;height:40px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 12px)}
+  @media (prefers-reduced-motion:no-preference){
+    .masthead{animation:rise 1.1s cubic-bezier(.2,.7,.1,1) both}
+    .cover-img{animation:fade 1.4s .2s ease both}
+    .lines{animation:fade 1.2s .5s ease both}
+    @keyframes rise{from{transform:translateY(.12em);opacity:0}to{transform:none;opacity:1}}
+    @keyframes fade{from{opacity:0}to{opacity:1}}
+  }
+
+  /* ---------- contents ---------- */
+  .contents{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:clamp(2rem,4vw,3rem) 0}
+  .contents .wrap{display:grid;grid-template-columns:minmax(200px,1fr) 3fr;gap:2rem}
+  .contents h2{margin:0;font:italic 400 clamp(2.2rem,4vw,3.4rem)/.95 var(--serif)}
+  .contents ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem 2rem}
+  .contents li a{display:grid;grid-template-columns:auto 1fr;gap:.8rem;text-decoration:none;padding-top:.7rem;border-top:1px solid var(--rule)}
+  .contents li b{font:400 2rem/1 var(--serif);color:var(--red)}
+  .contents li span{font-size:.95rem;line-height:1.35}
+  .contents li span em{display:block;font:italic 400 1.15rem/1.2 var(--serif)}
+  .contents li a:hover em{color:var(--red)}
+
+  /* ---------- section heads ---------- */
+  section{padding:clamp(3.5rem,8vw,7rem) 0}
+  .sec-head{display:grid;grid-template-columns:auto 1fr;align-items:end;gap:.4rem 1.4rem;margin-bottom:clamp(2rem,4vw,3.5rem);border-bottom:2px solid var(--ink);padding-bottom:1rem}
+  .sec-head .num{grid-row:span 2;font:400 clamp(4rem,9vw,8rem)/.8 var(--serif);font-variation-settings:"opsz" 40;color:var(--red);letter-spacing:-.04em}
+  .sec-head h2{margin:0;font:500 clamp(2rem,5vw,4.4rem)/.95 var(--serif);letter-spacing:-.025em}
+  .sec-head h2 em{font-weight:400}
+
+  /* ---------- feature ---------- */
+  .feature-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:start}
+  .deck{font:italic 400 clamp(1.3rem,2.2vw,1.75rem)/1.35 var(--serif);margin:0 0 2rem;max-width:44ch}
+  .byline{margin:-1rem 0 2rem;color:var(--ink-2)}
+  .cols{column-count:2;column-gap:2.6rem;column-rule:1px solid var(--rule);font-size:1.02rem;line-height:1.7;hyphens:auto}
+  .cols p{margin:0 0 1rem}
+  .cols p:first-child::first-letter{float:left;font:700 5.4em/.78 var(--serif);color:var(--red);margin:.06em .1em 0 0}
+  .pull{column-span:all;margin:1.8rem 0 2rem;padding:1.5rem 0;border-top:3px double var(--ink);border-bottom:3px double var(--ink);text-align:center}
+  .pull q{display:block;font:italic 500 clamp(1.7rem,3.4vw,2.8rem)/1.1 var(--serif);quotes:"“" "”"}
+  .pull cite{display:block;margin-top:.8rem;font-style:normal}
+  figure{margin:0}
+  figcaption{margin-top:.6rem;color:var(--ink-2)}
+  figcaption.sc{font-weight:500;letter-spacing:.1em;line-height:1.5}
+  figcaption b{color:var(--ink)}
+  .feature-fig img{width:100%;aspect-ratio:9/14;object-fit:cover}
+  .aside-quote{margin-top:2rem;padding:1.3rem;background:var(--paper-2);border-left:3px solid var(--red)}
+  .aside-quote p{margin:0;font:italic 400 1.15rem/1.4 var(--serif)}
+  .aside-quote span{display:block;margin-top:.6rem}
+
+  /* ---------- numbers ---------- */
+  .numbers{background:var(--paper-2)}
+  .num-row{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+  .num-row div{padding:1.8rem 1.2rem;border-right:1px solid var(--rule)}
+  .num-row div:last-child{border-right:0}
+  .num-row strong{display:block;font:900 clamp(2.6rem,5vw,4.6rem)/.9 var(--serif);font-variation-settings:"opsz" 18;letter-spacing:-.02em}
+  .num-row strong sup{font-size:.4em;color:var(--red);vertical-align:.95em;margin-left:.05em}
+  .num-row span{display:block;margin-top:.7rem}
+  .num-note{margin-top:1rem;color:var(--ink-2);font-size:.85rem}
+
+  /* ---------- works ---------- */
+  .works{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1rem,2.2vw,2rem);align-items:start}
+  .work img{width:100%;object-fit:cover}
+  .work .cap{margin-top:.7rem}
+  .work .cap .meta{display:block;color:var(--ink-2)}
+  .work .cap q{display:block;margin:.35rem 0 .3rem;font:italic 500 1.2rem/1.3 var(--serif);quotes:"“" "”"}
+  .work .cap q.bn{font-style:normal;font-weight:400;font-size:1rem;line-height:1.6}
+  .work .eng{font:600 .78rem/1.3 var(--sans);letter-spacing:.06em;color:var(--red)}
+  .w-era{grid-column:1 / span 6}
+  .w-era img{aspect-ratio:4/5;object-position:50% 25%}
+  .w-era .cap q{font-size:clamp(1.6rem,2.6vw,2.2rem)}
+  .w-vivo{grid-column:7 / span 3;margin-top:5rem}
+  .w-mood{grid-column:10 / span 3}
+  .w-vivo img,.w-mood img,.w-utsho img,.w-punish img,.w-pran img{aspect-ratio:9/15}
+  .w-splayd{grid-column:1 / span 4}
+  .w-splayd img{aspect-ratio:1/1}
+  .w-danger{grid-column:5 / span 4;margin-top:4rem}
+  .w-danger img{aspect-ratio:3/4}
+  .w-utsho{grid-column:9 / span 4;margin-top:1.5rem}
+  .w-note{grid-column:1 / span 4;align-self:center;padding:1.6rem;border:1px solid var(--ink)}
+  .w-note h3{margin:0 0 .6rem;font:italic 500 1.6rem/1.1 var(--serif)}
+  .w-note p{margin:0;font-size:.95rem;color:var(--ink-2)}
+  .w-punish{grid-column:6 / span 3}
+  .w-pran{grid-column:9 / span 3;margin-top:3rem}
+
+  /* ---------- on air ---------- */
+  .air-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(2rem,4vw,4rem);align-items:start}
+  .air-fig img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.9)}
+  .air-list{list-style:none;margin:0;padding:0;counter-reset:a}
+  .air-list li{display:grid;grid-template-columns:3.2rem 1fr auto;gap:1rem;padding:1.15rem 0;border-top:1px solid var(--rule);counter-increment:a}
+  .air-list li:last-child{border-bottom:1px solid var(--rule)}
+  .air-list li::before{content:counter(a,decimal-leading-zero);font:400 1.6rem/1 var(--serif);color:var(--red)}
+  .air-list h3{margin:0;font:500 1.35rem/1.15 var(--serif)}
+  .air-list p{margin:.3rem 0 0;color:var(--ink-2);font-size:.93rem}
+  .air-list .tag{white-space:nowrap;align-self:start;margin-top:.3rem}
+  .yt-link{display:inline-block;margin-top:1.6rem}
+
+  /* ---------- recognition ---------- */
+  .award{background:var(--ink);color:var(--paper)}
+  .award .sec-head{border-color:var(--paper)}
+  .award .sec-head .num{color:var(--red-on-dark)}
+  .award-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+  .award-fig img{width:100%;max-width:480px;aspect-ratio:3/4;object-fit:cover}
+  .award figcaption{color:#c9bfb1}
+  .award figcaption b{color:var(--paper)}
+  .award h3{margin:0 0 1.2rem;font:400 clamp(1rem,1.4vw,1.1rem)/1.5 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red-on-dark)}
+  .trophies{display:grid;gap:1rem;margin:0 0 2rem}
+  .trophies div{border-top:1px solid #3c3530;padding-top:1rem}
+  .trophies strong{display:block;font:italic 500 clamp(2rem,4vw,3.4rem)/1 var(--serif)}
+  .trophies span{color:#c9bfb1;font-size:.95rem}
+  .award blockquote{margin:0;padding-left:1.2rem;border-left:2px solid var(--red-on-dark);font:italic 400 1.2rem/1.5 var(--serif);color:#efe7da}
+  .award blockquote footer{margin-top:.6rem;font:600 .72rem/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;font-style:normal;color:#c9bfb1}
+  .also{display:flex;gap:1rem;align-items:center;margin-top:2rem;padding-top:1.4rem;border-top:1px solid #3c3530}
+  .also img{width:72px;height:110px;object-fit:cover}
+  .also p{margin:0;font-size:.92rem;color:#c9bfb1}
+  .also p q{font-family:var(--serif);font-style:italic;color:var(--paper)}
+
+  /* ---------- credits ---------- */
+  .credits-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem)}
+  .credits dl{margin:0;display:grid;grid-template-columns:minmax(120px,auto) 1fr;border-top:1px solid var(--ink)}
+  .credits dt,.credits dd{margin:0;padding:1rem 0;border-bottom:1px solid var(--rule)}
+  .credits dt{padding-right:1.5rem;color:var(--ink-2)}
+  .credits dd{font:500 clamp(1.4rem,2.6vw,2.1rem)/1.15 var(--serif);letter-spacing:-.01em}
+  .credits dd .dot{color:var(--red);padding:0 .35em}
+  .credits dd small{font:400 .9rem/1.4 var(--sans);color:var(--ink-2)}
+  .archive h3{margin:0 0 1rem;font:italic 400 1.5rem/1.2 var(--serif)}
+  .archive p{margin:0 0 1.4rem;color:var(--ink-2);font-size:.95rem}
+  .hl{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem .8rem}
+  .hl figure{text-align:center}
+  .hl img{width:100%;max-width:96px;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto;border:2px solid var(--paper);box-shadow:0 0 0 1px var(--ink)}
+  .hl figcaption{margin-top:.45rem;font-size:.64rem;letter-spacing:.12em}
+
+  /* ---------- collaborate ---------- */
+  .collab{border-top:2px solid var(--ink)}
+  .collab-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+  .collab h2{margin:0;font:400 clamp(2.6rem,6.4vw,6rem)/.92 var(--serif);letter-spacing:-.035em}
+  .collab h2 em{color:var(--red)}
+  .collab .lede{max-width:46ch;margin:1.5rem 0 2rem;font-size:1.05rem;color:var(--ink-2)}
+  .offer{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+  .offer li{border:1px solid var(--ink);padding:.45rem .9rem;border-radius:99px;font-size:.88rem}
+  .letters{border:1px solid var(--ink);padding:clamp(1.4rem,3vw,2.2rem);background:var(--paper-2)}
+  .letters h3{margin:0 0 1rem;font:italic 500 1.5rem/1.1 var(--serif)}
+  .letters dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.75rem 1.2rem}
+  .letters dt{color:var(--ink-2)}
+  .letters dd{margin:0;overflow-wrap:anywhere}
+  .ph{font-family:var(--sans);background:#fff6e0;border:1px dashed #a08c66;padding:0 .35em;color:#5d4a26}
+  .btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.2rem;background:var(--ink);color:var(--paper);text-decoration:none;font:600 .78rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+  .btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+  .btn:hover{background:var(--red);color:#fff;border-color:var(--red)}
+
+  footer.site{border-top:1px solid var(--ink);padding:2rem 0 2.5rem}
+  footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:baseline}
+  footer.site .mark{font:900 2.2rem/1 var(--serif);color:var(--red);letter-spacing:-.04em}
+  footer.site p{margin:0;color:var(--ink-2);font-size:.85rem;max-width:60ch}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1000px){
+    .cover-grid{grid-template-columns:1fr 1fr}
+    .cover-img{grid-column:1 / -1;grid-row:1;max-width:520px;margin:0 auto;width:100%}
+    .lines.left{text-align:left}
+    .num-row{grid-template-columns:repeat(3,1fr)}
+    .num-row div:nth-child(3){border-right:0}
+    .num-row div:nth-child(n+4){border-top:1px solid var(--rule)}
+    .feature-grid,.air-grid,.award-grid,.credits-grid,.collab-grid{grid-template-columns:1fr}
+    .feature-fig{max-width:420px}
+    .works{grid-template-columns:repeat(6,minmax(0,1fr))}
+    .w-era{grid-column:1 / -1}
+    .w-vivo,.w-mood,.w-punish,.w-pran,.w-utsho{grid-column:span 3;margin-top:0}
+    .w-danger{grid-column:span 3;margin-top:0}
+    .w-splayd{grid-column:1 / -1;margin-top:0}
+    .w-splayd img{aspect-ratio:4/3}
+    .w-note{grid-column:1 / -1}
+  }
+  @media (max-width:640px){
+    .strip nav{display:none}
+    .masthead{font-size:27vw;margin-bottom:-.2em}
+    .cover-grid{grid-template-columns:1fr;gap:1.6rem}
+    .lines{gap:1.3rem}
+    .contents .wrap{grid-template-columns:1fr}
+    .cols{column-count:1}
+    .num-row{grid-template-columns:1fr 1fr}
+    .num-row div{border-right:0!important;border-top:1px solid var(--rule)}
+    .num-row div:nth-child(odd){border-right:1px solid var(--rule)!important}
+    .num-row div:last-child{grid-column:1 / -1}
+    .works{grid-template-columns:1fr 1fr;gap:1.2rem .9rem}
+    .w-vivo,.w-mood,.w-punish,.w-pran,.w-utsho,.w-danger{grid-column:span 1}
+    .w-era .cap q{font-size:1.5rem}
+    .work .cap q{font-size:1.02rem}
+    .work .cap q.bn{font-size:.9rem}
+    .air-list li{grid-template-columns:2.4rem 1fr}
+    .air-list .tag{grid-column:2}
+    .credits dl{grid-template-columns:1fr}
+    .credits dt{padding-bottom:0;border-bottom:0}
+    .hl{grid-template-columns:repeat(4,1fr)}
+    .letters dl{grid-template-columns:1fr;gap:.2rem}
+    .letters dd{margin-bottom:.7rem}
+    .also{align-items:flex-start}
+  }
+</style>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="/smita-samples/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Smita Chowdhury · Her Era">
+<meta property="og:description" content="“Honey it’s my ERA …” as a fashion-magazine cover and feature story.">
+<meta property="og:image" content="https://mubasshiraafia.github.io/smita-samples/thumbs/her-era.jpg">
+<style>
+.smp-back,.smp-end,.smp-end *{all:revert;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.smp-back{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;align-items:center;min-height:44px;padding:0 18px 0 14px;border-radius:999px;background:rgba(20,17,18,.92);color:#fff;font-size:15px;font-weight:600;text-decoration:none;box-shadow:0 0 0 1px rgba(255,255,255,.22),0 6px 20px rgba(0,0,0,.28);transition:opacity .2s}
+.smp-back.off{opacity:0;pointer-events:none;visibility:hidden}
+.smp-end{position:relative;z-index:1;display:block;background:#141112;color:#fff;padding:30px 20px calc(34px + env(safe-area-inset-bottom));text-align:center}
+.smp-end p{margin:0 0 16px;font-size:15px;line-height:1.5;color:#d8d0d2}
+.smp-end div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.smp-end a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-size:16px;font-weight:600;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.smp-end a.go{background:#fff;color:#141112;border-color:#fff}
+.smp-back:focus-visible,.smp-end a:focus-visible{outline:3px solid #ff8a9a;outline-offset:3px}
+@media print{.smp-back,.smp-end{display:none}}</style>
+</head>
+<body>
+<a class="skip" href="#feature">Skip to the story</a>
+
+<div class="strip">
+  <div class="wrap">
+    <span class="sc">Vol. 01 · The December Issue · 2026</span>
+    <nav class="sc" aria-label="Sections">
+      <a href="#feature">Feature</a><a href="#work">Work</a><a href="#on-air">On Air</a><a href="#credits">Credits</a><a href="#collab">Collaborate</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ============ COVER ============ -->
+<header class="cover wrap" aria-label="Cover">
+  <h1 class="masthead"><small>Smita Chowdhury · স্মিতা চৌধুরী</small>SMITA</h1>
+  <div class="cover-grid">
+    <div class="lines left">
+      <div class="line">
+        <span class="k sc">The cover story</span>
+        <h2>“Honey it’s my ERA …”</h2>
+        <p>The host and emcee who became an entertainer, in red</p>
+      </div>
+      <div class="line">
+        <span class="huge">144K</span>
+        <p class="big">and counting</p>
+        <p>1,172 posts of glamour, comedy and brand stories on @smita_lizz</p>
+      </div>
+    </div>
+
+    <figure class="cover-img">
+      <img src="/smita-samples/assets/red-gown-era.jpg" alt="Smita Chowdhury in a red sequinned gown, one hand in her hair, posing in a bright corridor" width="512" height="640">
+      <span class="issue sc">Verified ✓ @smita_lizz</span>
+    </figure>
+
+    <div class="lines">
+      <div class="line">
+        <span class="k sc">Plus</span>
+        <h2>Best Brand Promoter 2026</h2>
+        <p>And Popular Content Creator, at the Honda presents Content Creator Award</p>
+      </div>
+      <div class="line">
+        <span class="k sc">Exclusive</span>
+        <h2>Utsho &amp; me</h2>
+        <p><span class="bn">উৎস</span>, the couple sketches, and why a wife’s mood makes the best punchline</p>
+      </div>
+      <div class="line barcode" aria-hidden="true">
+        <i></i><span class="sc">Influencer · Host · Emcee</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ CONTENTS ============ -->
+<nav class="contents" aria-label="In this issue">
+  <div class="wrap">
+    <h2>In this<br>issue</h2>
+    <ol>
+      <li><a href="#feature"><b>01</b><span><em>The Host</em>From the microphone to the main character</span></a></li>
+      <li><a href="#numbers"><b>02</b><span><em>By the Numbers</em>Instagram, Threads, YouTube</span></a></li>
+      <li><a href="#work"><b>03</b><span><em>The Work</em>Selected posts, in her own words</span></a></li>
+      <li><a href="#on-air"><b>04</b><span><em>On Air</em>Shows, quizzes and interviews</span></a></li>
+      <li><a href="#award"><b>05</b><span><em>Two Awards, One Night</em>Recognition, 2026</span></a></li>
+      <li><a href="#credits"><b>06</b><span><em>Credits</em>The brands she has worked with</span></a></li>
+      <li><a href="#collab"><b>07</b><span><em>Collaborate</em>Work with Smita</span></a></li>
+    </ol>
+  </div>
+</nav>
+
+<main>
+<!-- ============ 01 FEATURE ============ -->
+<section id="feature" aria-labelledby="feature-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">01</span>
+      <span class="sc">The Feature</span>
+      <h2 id="feature-h">The host who became <em>an entertainer</em></h2>
+    </div>
+    <div class="feature-grid">
+      <div>
+        <p class="deck">She built her name holding a stage together. Then she turned the camera around, and the stage came with her.</p>
+        <p class="byline sc">Smita Chowdhury · <span class="bn">স্মিতা চৌধুরী</span> · Bangladesh</p>
+        <div class="cols">
+          <p>Smita Chowdhury started behind a microphone. Anchoring and emceeing came first: the voice that keeps an event moving. Her YouTube channel, <em>Hello with Smita</em>, puts it in one line: “Anchoring is my profession. Now I became entertainer.”</p>
+          <p>Today her Instagram, <strong>@smita_lizz</strong>, is verified and followed by 144K people across 1,172 posts. The feed has two moods. One is the red carpet: crimson gowns, sequins, chandeliers, a gilded throne. The other is Bangla couple comedy with her husband, Utsho (<span class="bn">উৎস</span>), where a girlfriend’s or a wife’s temper is the punchline.</p>
+          <div class="pull">
+            <q>Hard work, honesty, and merit never go in vain.</q>
+            <cite class="sc">Smita, on winning two awards · January 2026</cite>
+          </div>
+          <p>The brands sit in between, and she makes them part of the show. Phones from vivo, OPPO and TECNO. Robi, Coca-Cola, PRAN Milk, BYD, Mastercard, SPLAYD. In January 2026, the Honda presents Content Creator Award, organised by Media Graphy, named her <em>Best Brand Promoter</em> and <em>Popular Content Creator</em> at the same ceremony.</p>
+          <p>She still hosts. <em>Hello with Smita</em> is her interview series, and her World Cup quiz shows cover both FIFA and T20 cricket: <span class="bn">ক্রিকেটের মজা কুইজের সাথে</span>. She writes in Bangla and English, often in the same caption, the way her audience talks.</p>
+        </div>
+      </div>
+      <aside>
+        <figure class="feature-fig">
+          <img src="/smita-samples/assets/throne-mastercard.jpg" alt="Smita in a maroon dress sitting on a black and gold throne-style chair under festive decorations" width="361" height="640" loading="lazy">
+          <figcaption class="sc"><b>On the throne.</b> Mastercard campaign, Chattogram · December 2026</figcaption>
+        </figure>
+        <div class="aside-quote">
+          <p>“This journey was never easy… But I chose to keep going.”</p>
+          <span class="sc">From her award post</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 NUMBERS ============ -->
+<section id="numbers" class="numbers" aria-labelledby="numbers-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <span class="sc">By the Numbers</span>
+      <h2 id="numbers-h">An audience, <em>in figures</em></h2>
+    </div>
+    <div class="num-row">
+      <div><strong>144<sup>K</sup></strong><span class="sc">Instagram followers</span></div>
+      <div><strong>1,172</strong><span class="sc">Instagram posts</span></div>
+      <div><strong>33.6<sup>K</sup></strong><span class="sc">Threads followers</span></div>
+      <div><strong>7.98<sup>K</sup></strong><span class="sc">YouTube subscribers</span></div>
+      <div><strong>48</strong><span class="sc">Videos on Hello with Smita</span></div>
+    </div>
+    <p class="num-note">As shown on her public profiles, 14 December 2026. Audience breakdown: <span class="ph">[demographics to be added]</span></p>
+  </div>
+</section>
+
+<!-- ============ 03 WORK ============ -->
+<section id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">03</span>
+      <span class="sc">The Work</span>
+      <h2 id="work-h">Selected posts, <em>in her own words</em></h2>
+    </div>
+
+    <div class="works">
+      <figure class="work w-era">
+        <img src="/smita-samples/assets/red-gown-era.jpg" alt="Smita in a red sequinned gown posing in a long glossy corridor" width="512" height="640" loading="lazy">
+        <figcaption class="cap">
+          <span class="meta sc">No. 01 · Instagram post · 5 June 2025</span>
+          <q>Honey it’s my ERA …</q>
+          <span class="eng">3,278 likes · 87 comments</span>
+        </figcaption>
+      </figure>
+
+      <figure class="work w-vivo">
+        <img src="/smita-samples/assets/skit-vivo.jpg" alt="Comedy sketch still: a man eating rice alone at a dining table" width="360" height="640" loading="lazy">
+        <figcaption class="cap">
+          <span class="meta sc">No. 02 · Reel · vivo Y500 · 8 July 2026</span>
+          <q class="bn" lang="bn">তোমার গার্লফেন্ড কিংবা বউয়ের কি রাগ কমছেই না??</q>
+          <span class="eng">3,079 likes · 33 comments</span>
+        </figcaption>
+      </figure>
+
+      <figure class="work w-mood">
+        <img src="/smita-samples/assets/mood-swing.jpg" alt="Smita in a brown jacket and teal top, waving and smiling outdoors" width="361" height="640" loading="lazy">
+        <figcaption class="cap">
+          <span class="meta sc">No. 03 · Reel · 12 Dec 2026</span>
+          <q>Nature’s mood swing</q>
+          <span class="eng">550 likes · 4 comments</span>
+        </figcaption>
+      </figure>
+
+      <figure class="work w-splayd">
+        <img src="/smita-samples/assets/splayd.jpg" alt="Smita in a leopard-print dress beside sneaker shelves and a SPLAYD 12.12 sale banner" width="640" height="640" loading="lazy">
+        <figcaption class="cap">
+          <span class="meta sc">No. 04 · Post · SPLAYD 12.12 · 12 Dec 2026</span>
+          <q>Oh my god SPLAYD is giving flat 50% discounts on their sneakers 🙀</q>
+          <span class="eng">64 likes · 5 comments</span>
+        </figcaption>
+      </figure>
+
+      <figure class="work w-danger">
+        <img src="/smita-samples/assets/danger-is-on.jpg" alt="Smita in a black outfit walking through a decorated banquet hall" width="480" height="640" loading="lazy">
+        <figcaption class="cap">
+          <span class="meta sc">No. 05 · Carousel · 27 Nov 2026</span>
+          <q>The danger is on</q>
+          <span class="eng">359 likes · 10 comments</span>
+        </figcaption>
+      </figure>
+
+      <figure class="work w-utsho">
+        <img src="/smita-samples/assets/utsho-abdar.jpg" alt="Comedy sketch: Utsho stands behind Smita, who sits in a red and orange saree" width="361" height="640" loading="lazy">
+        <figcaption class="cap">
+          <span class="meta sc">No. 06 · Reel · with Utsho · 4 Dec 2026</span>
+          <q class="bn" lang="bn">উৎসের কিছু কিছু আবদারে আমি খুব বিপদে পরি। 😔😔</q>
+          <span class="eng">341 likes · 7 comments</span>
+        </figcaption>
+      </figure>
+
+      <div class="w-note">
+        <h3>Editor’s note</h3>
+        <p>Her two biggest posts here are opposites: a red gown (3,278 likes) and a Bangla couple sketch for vivo (3,079 likes). Her audience comes for the glamour and stays for the jokes.</p>
+      </div>
+
+      <figure class="work w-punish">
+        <img src="/smita-samples/assets/skit-punishment.jpg" alt="Comedy sketch still: Utsho and Smita outdoors, Smita pointing and laughing" width="361" height="640" loading="lazy">
+        <figcaption class="cap">
+          <span class="meta sc">No. 07 · Reel · 9 Dec 2026</span>
+          <q class="bn" lang="bn">তোমরা যারা এরকম করো , তোমাদের এমন শাস্তিই হওয়া উচিত,,বুঝছো??</q>
+          <span class="eng">330 likes · 7 comments</span>
+        </figcaption>
+      </figure>
+
+      <figure class="work w-pran">
+        <img src="/smita-samples/assets/pran-the-end.jpg" alt="Smita in a green dress with a crowd and a camera crew at an event" width="361" height="640" loading="lazy">
+        <figcaption class="cap">
+          <span class="meta sc">No. 08 · Reel · PRAN Milk · 7 Dec 2026</span>
+          <q class="bn" lang="bn">অবশেষে THE END😔 প্রাণ মিল্ক খাঁটি খামারি সম্মাননা ২০২৬</q>
+          <span class="eng">264 likes · 6 comments</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 ON AIR ============ -->
+<section id="on-air" aria-labelledby="air-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">04</span>
+      <span class="sc">On Air</span>
+      <h2 id="air-h">Shows, quizzes <em>&amp; interviews</em></h2>
+    </div>
+    <div class="air-grid">
+      <figure class="air-fig">
+        <img src="/smita-samples/assets/somoy-interview.jpg" alt="Thumbnail of Smita's Somoy Entertainment interview, sitting opposite the host" width="480" height="360" loading="lazy">
+        <figcaption class="sc"><b>Somoy Entertainment.</b> Interview, 124K views</figcaption>
+      </figure>
+      <div>
+        <ul class="air-list">
+          <li><div><h3>Hello with Smita</h3><p>Her own interview series. Season 1.</p></div><span class="tag sc">Host</span></li>
+          <li><div><h3>FIFA World Cup Quiz</h3><p>Several episodes, 2026.</p></div><span class="tag sc">Host</span></li>
+          <li><div><h3>T20 World Cup Quiz</h3><p><span class="bn">ক্রিকেটের মজা কুইজের সাথে</span>, 9+ parts.</p></div><span class="tag sc">Host</span></li>
+          <li><div><h3>Somoy TV · Somoy Entertainment</h3><p class="bn">“দেশের যুবকদের হৃদয় ভেঙে উৎস আমাকে বিয়ে করেছে”</p></div><span class="tag sc">Guest</span></li>
+          <li><div><h3>Green Entertainment</h3><p class="bn">“বিয়ের পরে জীবন বদলে যায়” · “স্বামীর কোন দিকটি খারাপ লাগে স্মিতার?”</p></div><span class="tag sc">Guest</span></li>
+          <li><div><h3>Ehtesham’s Studio</h3><p>Presented by The Autograph. Live.</p></div><span class="tag sc">Guest</span></li>
+        </ul>
+        <a class="yt-link btn alt" href="https://www.youtube.com/@hellowithsmita" target="_blank" rel="noopener">Watch on YouTube · @hellowithsmita</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 RECOGNITION ============ -->
+<section id="award" class="award" aria-labelledby="award-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">05</span>
+      <span class="sc">Recognition</span>
+      <h2 id="award-h">Two awards, <em>one night</em></h2>
+    </div>
+    <div class="award-grid">
+      <figure class="award-fig">
+        <img src="/smita-samples/assets/award-honda.jpg" alt="Smita in a sequinned dress kissing one trophy while holding a second" width="480" height="640" loading="lazy">
+        <figcaption class="sc"><b>January 2026.</b> Honda presents Content Creator Award, organised by Media Graphy</figcaption>
+      </figure>
+      <div>
+        <h3>Content Creator Award 2026</h3>
+        <div class="trophies">
+          <div><strong>Popular Content Creator</strong><span>Award 1 of 2</span></div>
+          <div><strong>Best Brand Promoter</strong><span>Award 2 of 2 · judged and voted: “Thanks to all the judges for marking me the highest and to the people who voted me over the night crazily.”</span></div>
+        </div>
+        <blockquote>
+          “This is not just an award — it’s proof that dreams do come true when you don’t stop believing.”
+          <footer>Smita · Instagram · 8 January 2026</footer>
+        </blockquote>
+        <div class="also">
+          <img src="/smita-samples/assets/achievements.jpg" alt="Smita holding a trophy beside Utsho at an awards event" width="361" height="640" loading="lazy">
+          <p>25 November 2026: <q>Achievements unlocked ❤️❤️❤️</q><br>Award and event: <span class="ph">[to be confirmed]</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 CREDITS ============ -->
+<section id="credits" class="credits" aria-labelledby="credits-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">06</span>
+      <span class="sc">Credits</span>
+      <h2 id="credits-h">With thanks to <em>the brands</em></h2>
+    </div>
+    <div class="credits-grid">
+      <dl>
+        <dt class="sc">Mobile</dt><dd>vivo<span class="dot">·</span>OPPO<span class="dot">·</span>TECNO BD</dd>
+        <dt class="sc">Telecom</dt><dd>Robi</dd>
+        <dt class="sc">Food &amp; drink</dt><dd>Coca-Cola<span class="dot">·</span>PRAN Milk</dd>
+        <dt class="sc">Automotive</dt><dd>BYD</dd>
+        <dt class="sc">Payments</dt><dd>Mastercard</dd>
+        <dt class="sc">Retail</dt><dd>SPLAYD<span class="dot">·</span>Porcelaina</dd>
+        <dt class="sc">Also</dt><dd>Bioxin<span class="dot">·</span>Legends <small>(collab)</small></dd>
+      </dl>
+      <div class="archive">
+        <h3>From the story archive</h3>
+        <p>Campaigns saved to her Instagram highlights.</p>
+        <div class="hl">
+          <figure><img src="/smita-samples/assets/hl-vivo.jpg" alt="vivo highlight cover" width="150" height="150" loading="lazy"><figcaption class="sc">vivo</figcaption></figure>
+          <figure><img src="/smita-samples/assets/hl-oppo.jpg" alt="OPPO highlight cover" width="150" height="150" loading="lazy"><figcaption class="sc">OPPO</figcaption></figure>
+          <figure><img src="/smita-samples/assets/hl-tecno.jpg" alt="TECNO BD highlight cover" width="150" height="150" loading="lazy"><figcaption class="sc">TECNO BD</figcaption></figure>
+          <figure><img src="/smita-samples/assets/hl-byd.jpg" alt="BYD highlight cover" width="150" height="150" loading="lazy"><figcaption class="sc">BYD</figcaption></figure>
+          <figure><img src="/smita-samples/assets/hl-coke.jpg" alt="Coke highlight cover" width="150" height="150" loading="lazy"><figcaption class="sc">Coke</figcaption></figure>
+          <figure><img src="/smita-samples/assets/hl-bioxin.jpg" alt="Bioxin highlight cover" width="150" height="150" loading="lazy"><figcaption class="sc">Bioxin</figcaption></figure>
+          <figure><img src="/smita-samples/assets/hl-legends.jpg" alt="Legends collab highlight cover" width="150" height="150" loading="lazy"><figcaption class="sc">Legends</figcaption></figure>
+          <figure><img src="/smita-samples/assets/hl-beauty.jpg" alt="Beauty orders highlight cover" width="150" height="150" loading="lazy"><figcaption class="sc">Beauty</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 COLLABORATE ============ -->
+<section id="collab" class="collab" aria-labelledby="collab-h">
+  <div class="wrap collab-grid">
+    <div>
+      <span class="sc" style="color:var(--red)">07 · Collaborate</span>
+      <h2 id="collab-h">Let’s make the <em>next issue</em> together.</h2>
+      <p class="lede">For brand campaigns, hosting and emcee bookings, and event appearances. She works in Bangla and English, on camera and on stage.</p>
+      <ul class="offer">
+        <li>Brand campaigns</li><li>Reels &amp; couple sketches</li><li>Hosting &amp; emcee</li><li>Event appearances</li><li>Interviews &amp; shows</li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="https://www.instagram.com/smita_lizz/" target="_blank" rel="noopener">Instagram · @smita_lizz</a>
+        <a class="btn alt" href="https://www.threads.com/@smita_lizz" target="_blank" rel="noopener">Threads</a>
+        <a class="btn alt" href="https://www.youtube.com/@hellowithsmita" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+    <div class="letters">
+      <h3>Letters to Smita</h3>
+      <dl>
+        <dt class="sc">Email</dt><dd><span class="ph">[email address]</span></dd>
+        <dt class="sc">WhatsApp</dt><dd><span class="ph">[phone number]</span></dd>
+        <dt class="sc">Manager</dt><dd><span class="ph">[manager name]</span></dd>
+        <dt class="sc">Rates</dt><dd><span class="ph">[rate card]</span></dd>
+        <dt class="sc">Facebook</dt><dd><span class="ph">[Facebook page URL]</span></dd>
+        <dt class="sc">Based in</dt><dd>Bangladesh · <span class="ph">[city]</span></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span class="mark">SMITA</span>
+    <p><strong>Sample design. Not a live site.</strong> Figures, captions and photos come from Smita Chowdhury’s public Instagram, Threads and YouTube, 14 December 2026. Brand names are shown as plain text, not logos.</p>
+  </div>
+</footer>
+<a class="smp-back" href="/smita-samples/">← All designs</a>
+<nav class="smp-end" aria-label="Samples"><p>Design 3 of 6 · Her Era</p><div><a href="/smita-samples/">← All designs</a><a class="go" href="/smita-samples/mood-swing/">Next: Mood Swing →</a></div></nav>
+<script>(function(){var b=document.querySelector('.smp-back'),e=document.querySelector('.smp-end');if('IntersectionObserver' in window)new IntersectionObserver(function(x){b.classList.toggle('off',x[0].isIntersecting)}).observe(e)})()</script>
+</body>
+</html>
