@@ -3,279 +3,223 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smita Chowdhury · Brand Room</title>
-<meta name="description" content="Smita Chowdhury: host, emcee and Best Brand Promoter (Honda presents Content Creator Award 2026). Media kit sample.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif&family=Hind+Siliguri:wght@400;500;600&family=Manrope:wght@400;500;600&family=Noto+Serif+Bengali:wght@500&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#ffffff;
-    --blush:#fbf3f2;
-    --blush-2:#f6e6e4;
-    --line:#ecdcda;
-    --ink:#24262b;
-    --ink-2:#555a63;
-    --ink-3:#6e737c;
-    --rose:#d6334a;
-    --rose-ink:#b3243a;
-    --rose-soft:#fde8eb;
-    --radius:22px;
-    --radius-sm:14px;
-    --shadow:0 1px 2px rgba(36,38,43,.04),0 8px 30px -12px rgba(120,40,50,.14);
-    --bn:"Hind Siliguri",system-ui,sans-serif;
-  }
-  *{box-sizing:border-box}
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  img{display:block;max-width:100%}
-  a{color:inherit}
-  .bn{font-family:var(--bn)}
-  .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-  .label{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-ink)}
-  .muted{color:var(--ink-2)}
-  .ph{display:inline-block;padding:1px 8px;border:1px dashed #d9a7ae;border-radius:6px;background:#fff7f8;color:var(--rose-ink);font-weight:600;font-size:.92em;white-space:nowrap}
-  h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.1}
-  h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
-  section{padding:72px 0}
-  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px;flex-wrap:wrap}
-  .sec-head p{margin:10px 0 0;max-width:560px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
-  .btn:hover{transform:translateY(-1px)}
-  .btn-rose{background:var(--rose);color:#fff}
-  .btn-rose:hover{background:var(--rose-ink)}
-  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
-  .btn svg{width:16px;height:16px}
-  :focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:8px}
+/* The Brand Room: a quiet garden room with two sides, Smita the content creator and Smita the MC and host.
+   Day light by default; the hanging lamp switches to evening. Every colour is a variable below. */
+:root{color-scheme:light;--wall:#e8eeea;--wall2:#dce6e0;--sun:#f3f7f4;--floor:#d6ccbd;--trim:#f6f9f6;--card:#f9fbf9;--line:#c3d1c9;--ink:#23312c;--mute:#4e5e57;--leaf:#2e5f52;--on:#fff;--soft:#b9d0c5;--rose:#96495f;--rose1:#c58a9a;--rose2:#a86478;--rose3:#8c4d61;--wood:#a88a70;--wood2:#836851;--gold:#b8965c;--shade:#f6ead2;--sky:#d3e6e8;--moon:#fbf6e6;--hill:#b5cfc3;--palm:#5f8f7b;--palm2:#7da893;--shut:#7fa394;--shut2:#6a9080;--shadow:rgba(35,60,50,.15)}
+[data-light=evening]{color-scheme:dark;--wall:#26352f;--wall2:#1f2c28;--sun:#2a3a34;--floor:#1b2522;--trim:#344740;--card:#2f403a;--line:#43574f;--ink:#e8efeb;--mute:#b4c4bc;--leaf:#a3d0be;--on:#15231e;--soft:#4a665b;--rose:#dc9fb0;--rose1:#9d6474;--rose2:#7f4c5b;--rose3:#663b48;--wood:#7d6552;--wood2:#604c3d;--gold:#d0ae74;--shade:#ffe5b4;--sky:#33495a;--moon:#f1e6c6;--hill:#2c4348;--palm:#3d6456;--palm2:#4c7767;--shut:#4b695e;--shut2:#3d584e;--shadow:rgba(0,0,0,.3)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 17px/1.65 Manrope,"Hind Siliguri",system-ui,sans-serif;overflow-x:clip;transition:background .5s,color .5s}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,fieldset,blockquote{margin:0;padding:0;border:0}
+ul,ol{list-style:none}
+img{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.8) contrast(.96) brightness(1.03)}
+img[src*="danger-is-on"]{filter:saturate(.35) brightness(1.08)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+a{color:inherit;text-underline-offset:4px}
+h1,h2,h3,.serif{font-family:"Hedvig Letters Serif","Noto Serif Bengali",Georgia,serif;font-weight:400;line-height:1.16;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,68px)}
+h2{font-size:clamp(34px,4.2vw,56px)}
+h3{font-size:clamp(27px,2.8vw,37px)}
+h4{font-size:18px;font-weight:600;line-height:1.35}
+:lang(bn) h1,:lang(bn) h2,:lang(bn) h3,:lang(bn) .serif{line-height:1.4;font-weight:500}
+:lang(bn) h1{font-size:clamp(38px,4.4vw,58px)}:lang(bn) h2{font-size:clamp(30px,3.6vw,46px)}:lang(bn) h3{font-size:clamp(25px,2.5vw,32px)}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px;border-radius:6px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.m{color:var(--mute)}.s{font-size:15px}
+section{padding-block:clamp(52px,7vw,92px)}
+.head{max-width:640px;margin-bottom:30px}.head p{margin-top:10px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:10px;background:var(--leaf);color:var(--on);font-weight:600;font-size:16px;text-decoration:none;transition:filter .2s}
+.btn:hover{filter:brightness(1.12)}
+.btn.q{background:none;color:var(--leaf);box-shadow:inset 0 0 0 1.5px var(--leaf)}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-weight:500;font-size:16px}
+.chip[aria-pressed=true]{background:var(--leaf);color:var(--on);box-shadow:none}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 
-  /* nav */
-  .nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .mono{width:38px;height:38px;border-radius:12px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;white-space:nowrap;font-weight:800;font-size:15px;letter-spacing:-.02em}
-  .mono span{color:#ff8b9b}
-  .brand b{display:block;font-size:15px;line-height:1.1}
-  .brand small{display:block;font-size:11.5px;color:var(--ink-3);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-  .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:600;color:var(--ink-2)}
-  .nav ul a{text-decoration:none}
-  .nav ul a:hover{color:var(--rose-ink)}
-  @media (max-width:900px){.nav ul{display:none}}
-  @media (max-width:520px){.nav .btn-rose .t-long{display:none}.brand small{display:none}.nav .btn-rose{padding:10px 14px;font-size:13.5px}}
+.bar{position:sticky;top:0;z-index:20;background:var(--wall);border-bottom:1px solid var(--line);transition:background .5s}
+.bar .w{display:flex;align-items:center;gap:20px;min-height:64px}
+.bar .me{margin-right:auto;text-decoration:none;font-size:21px;white-space:nowrap}
+.bar nav{display:flex;gap:20px}.bar nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--mute);font-size:16px;white-space:nowrap}.bar nav a:hover{color:var(--ink)}
+.sq{min-width:44px;min-height:44px;border-radius:10px;box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600;padding:0 12px;display:inline-grid;place-items:center}
+.bar .btn{min-height:44px;padding:0 18px;white-space:nowrap}
 
-  /* hero */
-  .hero{padding:44px 0 40px;background:linear-gradient(180deg,var(--blush) 0%,#fff 100%)}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
-  .chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 8px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:13px;font-weight:700;box-shadow:var(--shadow)}
-  .chip .tick{width:20px;height:20px;border-radius:50%;background:#3897f0;display:grid;place-items:center}
-  .chip .tick svg{width:12px;height:12px}
-  .hero h1{font-size:clamp(46px,7vw,86px);font-weight:800;letter-spacing:-.045em;margin:20px 0 6px}
-  .hero h1 em{font-style:normal;color:var(--rose)}
-  .hero .bn-name{font-family:var(--bn);font-size:22px;color:var(--ink-2);font-weight:500}
-  .hero .lede{font-size:clamp(17px,1.6vw,19.5px);color:var(--ink-2);max-width:560px;margin:18px 0 26px}
-  .hero .lede strong{color:var(--ink)}
-  .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .qstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;max-width:560px}
-  .qstat{padding:16px 18px;border-radius:var(--radius-sm);background:#fff;border:1px solid var(--line)}
-  .qstat b{display:block;font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1}
-  .qstat span{display:block;font-size:12.5px;color:var(--ink-3);font-weight:600;margin-top:6px}
-  .hero-visual{position:relative;justify-self:center;width:min(380px,100%)}
-  .hero-photo{border-radius:28px;overflow:hidden;aspect-ratio:361/560;background:var(--blush-2);box-shadow:0 30px 60px -28px rgba(150,40,55,.45)}
-  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
-  .float{position:absolute;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:12px 14px;font-size:13px}
-  .float.award{left:-56px;bottom:74px;display:flex;gap:10px;align-items:center;max-width:250px}
-  .float.award .ic{flex:none;width:36px;height:36px;border-radius:10px;background:var(--rose-soft);display:grid;place-items:center;color:var(--rose)}
-  .float.award b{display:block;font-size:13.5px}
-  .float.award span{color:var(--ink-3);font-size:12px;line-height:1.35;display:block}
-  .float.post{right:-34px;top:40px;width:188px}
-  .float.post q{display:block;font-weight:700;font-size:14px;quotes:"“" "”"}
-  .float.post .meta{display:flex;gap:12px;margin-top:6px;color:var(--ink-3);font-size:12px;font-weight:600}
-  .float.post .meta i{font-style:normal;color:var(--rose)}
-  @media (max-width:960px){.hero-grid{grid-template-columns:1fr}.hero-visual{margin-top:10px}}
-  @media (max-width:560px){.float.post,.float.award{position:static;width:auto;max-width:none;margin-top:12px}.qstats{gap:8px}.qstat{padding:13px 12px}.qstat b{font-size:22px}}
+/* the room */
+.hero{position:relative;padding:0;overflow:hidden}
+.floor{position:absolute;inset:auto 0 0;height:78px;background:var(--floor);transition:background .5s}
+.tiles{height:34px;border-block:5px solid var(--trim);background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='%23fff' fill-opacity='.42'%3E%3Cpath d='M12 2c3 4 3 7 0 10-3-3-3-6 0-10zM12 22c-3-4-3-7 0-10 3 3 3 6 0 10zM2 12c4-3 7-3 10 0-3 3-6 3-10 0zM22 12c-4 3-7 3-10 0 3-3 6-3 10 0z'/%3E%3Cpath d='M36 4l8 8-8 8-8-8z' fill='%2396495f' fill-opacity='.2'/%3E%3Ccircle cx='36' cy='12' r='2.6'/%3E%3C/g%3E%3C/svg%3E");background-size:48px 24px;background-position:center;transition:background-color .5s}
+.floor .tiles{position:absolute;inset:auto 0 100%}
+[data-light=evening] .tiles{background-blend-mode:soft-light}
+.hero .w{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.26fr);gap:38px}
+.hello{align-self:center;padding:40px 0 132px}
+.hello .lead{margin-top:16px;font-size:19px;max-width:26em;color:var(--mute)}
+.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.sides a{display:block;padding:16px 18px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;transition:transform .25s}
+.sides a:hover{transform:translateY(-3px)}
+.sides b{display:block;font-size:21px;line-height:1.3;font-weight:400;color:var(--leaf)}.sides span{display:block;margin-top:4px;font-size:15px;line-height:1.5;color:var(--mute)}
+.nums{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:28px}
+.nums dt{font-size:28px;line-height:1.2}.nums dd{font-size:15px;color:var(--mute)}
+.scene{position:relative;aspect-ratio:640/600;align-self:end}
+.scene>*{position:absolute;display:block;left:var(--x);top:var(--t,auto);bottom:var(--b,auto);width:var(--s)}
+.scene button,.scene a{transition:transform .25s;text-decoration:none;text-align:center}
+.scene button:hover,.scene a:hover{transform:translateY(-4px)}
+.scene svg{display:block;width:100%;height:auto;overflow:visible}
+.scene i{position:absolute;left:50%;transform:translateX(-50%);font-style:normal;font-size:14px;font-weight:600;line-height:1.3;padding:3px 9px;border-radius:6px;background:var(--card);color:var(--ink);white-space:nowrap;transition:background .5s}
+.scene .up{bottom:calc(100% + 6px)}.scene .dn{top:calc(100% + 5px)}
+.frame{display:block;padding:7px;background:var(--wood);box-shadow:0 10px 18px var(--shadow);border-radius:3px}
+.frame img{border:6px solid var(--card);aspect-ratio:4/5}.frame.sqr img{aspect-ratio:1;object-position:60% 30%}.frame.wide img{aspect-ratio:16/10}
+.f1{--x:0;--t:9%;--s:23%}.f2{--x:26%;--t:6%;--s:18%}.f3{--x:26%;--t:28%;--s:18%}
+.pend{--x:46%;--t:-1%;--s:14%}.win{--x:62%;--t:3%;--s:38%}
+.tri{--x:0;--b:4%;--s:16%}.chair{--x:18%;--b:3%;--s:32%}.mic{--x:52%;--b:4%;--s:9.5%}.table{--x:64%;--b:5%;--s:36%}
+.orch{--x:65%;--b:22.4%;--s:9%}.cup{--x:75.5%;--b:22.4%;--s:9.5%}.phone{--x:87%;--b:22.4%;--s:12%}
+.glow{--x:18%;--t:4%;--s:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,220,160,.26),rgba(255,220,160,0));opacity:0;transition:opacity .5s;pointer-events:none}
+[data-light=evening] .glow{opacity:1}
 
-  /* platforms */
-  .platforms{padding:26px 0 8px}
-  .plat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .plat{display:flex;flex-direction:column;gap:18px;padding:22px;text-decoration:none;transition:transform .2s,border-color .2s}
-  .plat:hover{transform:translateY(-3px);border-color:#e3b9bf}
-  .plat-top{display:flex;justify-content:space-between;align-items:center}
-  .plat-name{display:flex;gap:10px;align-items:center;font-weight:700}
-  .plat-ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--blush);color:var(--rose)}
-  .plat-ic svg{width:19px;height:19px}
-  .plat-handle{font-size:12.5px;color:var(--ink-3);font-weight:600}
-  .plat-arrow{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink-2)}
-  .plat-nums{display:flex;gap:26px;align-items:end}
-  .plat-nums b{display:block;font-size:36px;font-weight:800;letter-spacing:-.035em;line-height:1}
-  .plat-nums span{font-size:12.5px;color:var(--ink-3);font-weight:600}
-  .plat-nums .sm b{font-size:22px}
-  .plat p{margin:0;font-size:13.5px;color:var(--ink-2)}
-  @media (max-width:860px){.plat-grid{grid-template-columns:1fr}}
+/* the two sides */
+.part{background:var(--wall2)}
+.part .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.part p{margin-top:14px;font-size:19px;max-width:29em}
+.part .row{margin-top:22px}.part .chip{text-decoration:none}
 
-  /* bento about */
-  .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
-  .b-about{grid-column:span 7;padding:32px;background:var(--ink);color:#f2eeee;border-color:var(--ink)}
-  .b-about .label{color:#ff9aa8}
-  .b-about h3{font-size:clamp(24px,2.6vw,32px);font-weight:800;margin:14px 0 16px;color:#fff}
-  .b-about p{color:#cfc9ca;margin:0 0 12px;max-width:560px}
-  .b-about .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-  .b-about .tags span{padding:6px 12px;border-radius:999px;border:1px solid #474a52;font-size:13px;font-weight:600;color:#eee}
-  .b-couple{grid-column:span 5;overflow:hidden;display:grid;grid-template-columns:150px 1fr}
-  .b-couple img{width:150px;height:100%;min-height:250px;object-fit:cover}
-  .b-couple .in{padding:24px 22px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
-  .b-couple h3{font-size:20px;font-weight:800;margin-top:10px}
-  .b-couple .bn-cap{font-family:var(--bn);font-size:15.5px;color:var(--ink-2);margin:0}
-  .b-couple .stat{font-size:12.5px;font-weight:700;color:var(--ink-3)}
-  .b-quote{grid-column:span 5;padding:28px;background:var(--blush);border-color:var(--blush-2)}
-  .b-quote blockquote{margin:14px 0 12px;font-size:21px;font-weight:700;letter-spacing:-.015em;line-height:1.3}
-  .b-quote blockquote::before{content:"“";color:var(--rose)}
-  .b-quote blockquote::after{content:"”";color:var(--rose)}
-  .b-quote cite{font-style:normal;font-size:13px;color:var(--ink-3);font-weight:600}
-  .b-host{grid-column:span 7;padding:28px;display:flex;gap:24px;align-items:center}
-  .b-host .ring{flex:none;width:96px;height:96px;border-radius:50%;padding:4px;background:conic-gradient(var(--rose),#f6a5b0,var(--rose))}
-  .b-host .ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid #fff}
-  .b-host h3{font-size:20px;font-weight:800;margin:8px 0 6px}
-  .b-host p{margin:0;color:var(--ink-2);font-size:15px}
-  @media (max-width:960px){.b-about,.b-couple,.b-quote,.b-host{grid-column:span 12}}
-  @media (max-width:520px){.b-couple{grid-template-columns:118px 1fr}.b-couple img{width:118px}.b-host{flex-direction:column;align-items:flex-start}.b-about{padding:26px 22px}}
+/* vox pops */
+.tvs{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:32px;align-items:start}
+.set{background:#22302b;padding:11px 11px 30px;border-radius:16px;position:relative}
+.set::after{content:"";position:absolute;right:20px;bottom:11px;width:8px;height:8px;border-radius:50%;background:#c58a9a}
+.screen{position:relative;aspect-ratio:16/9;border-radius:7px;overflow:hidden;background:#17211d}
+.screen img,.screen iframe{width:100%;height:100%;border:0;display:block}
+.play{position:absolute;inset:0;width:100%;display:grid;place-items:end start;padding:16px}
+.play span{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:10px;background:rgba(249,251,249,.95);color:#23312c;font-weight:600}
+.play:focus-visible{outline-offset:-6px;outline-color:#fff}
+.now{margin-top:14px;display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;justify-content:space-between}
+.chan button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;text-align:left;padding:11px 12px 12px;border-radius:10px}
+.chan li+li{border-top:1px solid var(--line)}
+.chan button:hover,.chan [aria-pressed=true]{background:var(--wall2)}.chan [aria-pressed=true] b{color:var(--leaf)}
+.chan b{font-weight:600;line-height:1.4}.chan small{font-size:15px;color:var(--mute);grid-column:1}.chan span{grid-row:1;grid-column:2;font-size:16px;font-weight:600}
+.chan em{grid-column:1/-1;height:4px;border-radius:2px;background:var(--line);margin-top:7px;overflow:hidden}.chan em u{display:block;height:100%;border-radius:2px;background:var(--rose1)}
 
-  /* brands */
-  .brands{background:var(--blush)}
-  .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .cat{padding:20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm)}
-  .cat .label{color:var(--ink-3)}
-  .cat .marks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-  .mark{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;background:var(--blush);font-weight:800;font-size:15px;letter-spacing:-.01em}
-  .mark.nothumb{padding-left:12px}
-  .mark img{width:26px;height:26px;border-radius:50%;object-fit:cover}
-  .cats .note{grid-column:1/-1;font-size:13px;color:var(--ink-3);margin:6px 2px 0}
-  @media (max-width:900px){.cats{grid-template-columns:1fr 1fr}}
-  @media (max-width:560px){.cats{grid-template-columns:1fr}}
+/* your turn at the mic */
+.turn{background:var(--wall2)}
+.turn .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,60px);align-items:center}
+.turn .who p{margin-top:10px;color:var(--mute)}.turn .who .frame{margin-top:22px;max-width:430px}
+.say{position:relative;background:var(--card);border-radius:18px;padding:clamp(22px,3vw,38px);min-height:390px;display:flex;flex-direction:column;justify-content:center}
+.say .serif{font-size:clamp(24px,2.4vw,32px);margin-top:6px}
+.opts{display:grid;gap:10px;margin-top:22px}
+.opts button{min-height:54px;padding:10px 18px;border-radius:10px;text-align:left;font-weight:500;box-shadow:inset 0 0 0 1px var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.opts button:not(:disabled):hover{background:var(--wall2);box-shadow:inset 0 0 0 1.5px var(--leaf)}
+.opts button:disabled{cursor:default;color:var(--mute)}.opts .yes:disabled{background:var(--leaf);color:var(--on);box-shadow:none}.opts .no:disabled{box-shadow:inset 0 0 0 1.5px var(--rose);color:var(--ink)}
+.dots{display:flex;gap:7px;margin-top:22px}.dots b{width:26px;height:4px;border-radius:2px;background:var(--line)}.dots b.on{background:var(--leaf)}
 
-  /* cases */
-  .cases{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .case{overflow:hidden;display:flex;flex-direction:column}
-  .case-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--blush-2)}
-  .case-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-  .case:hover .case-img img{transform:scale(1.04)}
-  .fmt{position:absolute;left:12px;top:12px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.94);font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
-  .case-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
-  .case-brand{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--rose-ink)}
-  .case-body p{margin:0;font-size:14.5px;color:var(--ink)}
-  .case-body p.bn{font-size:15.5px;line-height:1.5}
-  .case-body .what{font-size:13px;color:var(--ink-2)}
-  .case-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--ink-3)}
-  .case-foot .eng{display:flex;gap:12px}
-  .case-foot .eng span{display:inline-flex;align-items:center;gap:4px;color:var(--ink)}
-  .case-foot svg{width:14px;height:14px;color:var(--rose)}
-  @media (max-width:1040px){.cases{grid-template-columns:1fr 1fr}}
-  @media (max-width:520px){.cases{grid-template-columns:1fr}.case-img{aspect-ratio:5/4}}
+/* only from Smita */
+.sig{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:end}
+.sig button{display:block;width:100%;text-align:left}.sig .frame,.hang .frame{transition:transform .25s}.sig button:hover .frame,.hang button:hover .frame{transform:translateY(-4px)}
+.sig h4{margin-top:16px;font-size:20px}.sig p{margin-top:4px;color:var(--mute);font-size:16px}.sig strong{display:block;margin-top:8px;font-weight:600;color:var(--leaf);font-size:16px}
+.sig .frame img{aspect-ratio:4/5}.sig li:first-child .frame img{aspect-ratio:16/13;object-position:50% 25%}
+.tools{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:clamp(46px,6vw,72px) 0 26px;align-items:center}
+.hang{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 26px}
+.hang button{display:block;width:100%;text-align:left}
+.hang h4{margin-top:12px;font-size:17px}.hang small{font-size:15px;color:var(--mute)}
+.more{margin-top:30px;text-align:center}.more:empty{display:none}
 
-  /* chart */
-  .chart-card{padding:30px;display:grid;grid-template-columns:280px 1fr;gap:36px}
-  .chart-side h3{font-size:22px;font-weight:800;margin:12px 0 10px}
-  .chart-side p{margin:0 0 14px;font-size:14.5px;color:var(--ink-2)}
-  .legend{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:var(--ink-2);margin-top:16px}
-  .legend span{display:flex;align-items:center;gap:8px}
-  .legend i{width:12px;height:12px;border-radius:4px;background:var(--rose)}
-  .legend i.alt{background:#ec9aa6}
-  .bars{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
-  .bar{display:grid;grid-template-columns:170px 1fr 92px;grid-template-areas:'who bar val';gap:14px;align-items:center;font-size:13px}
-  .bar .who{grid-area:who}.bar svg{grid-area:bar}.bar .val{grid-area:val}
-  .bar .who{line-height:1.2}
-  .bar .who b{display:block;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .bar .who small{color:var(--ink-3);font-weight:600;font-size:11.5px}
-  .bar svg{width:100%;height:22px;display:block}
-  .bar .val{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
-  .bar .val small{display:block;font-weight:600;color:var(--ink-3);font-size:11px}
-  .chart-src{grid-column:1/-1;font-size:12.5px;color:var(--ink-3);margin:0;border-top:1px solid var(--line);padding-top:14px}
-  @media (max-width:900px){.chart-card{grid-template-columns:1fr;gap:20px}}
-  @media (max-width:620px){.chart-card{padding:22px 18px}.bars{gap:14px}.bar{grid-template-columns:1fr auto;grid-template-areas:'who val' 'bar bar';gap:6px 12px}.bar .val small{display:inline;margin-left:4px}.bar svg{height:16px}}
+/* her algorithm */
+.why{background:var(--wall2)}
+.beats{counter-reset:b;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 30px}
+.beats li{counter-increment:b;border-top:2px solid var(--soft);padding-top:16px}
+.beats li::before{content:counter(b);display:block;font:400 30px/1 "Hedvig Letters Serif",Georgia,serif;color:var(--rose);margin-bottom:12px}
+:lang(bn) .beats li::before{content:counter(b,bengali);font-family:"Noto Serif Bengali",serif}
+.beats p{margin-top:6px;font-size:16px;color:var(--mute)}
+.make{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(26px,4vw,54px);align-items:center;margin-top:clamp(44px,6vw,72px);background:var(--card);border-radius:18px;padding:clamp(22px,3vw,38px)}
+.make h4{font-size:22px}.make .row{margin-top:8px}
+.ep{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:#22302b;color:#fff}
+.ep img{height:100%;filter:saturate(.7) brightness(.8)}
+.ep div{position:absolute;inset:0;padding:clamp(16px,2.4vw,26px);display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(rgba(20,34,29,.5),rgba(20,34,29,.12) 34%,rgba(20,34,29,.82))}
+.ep b{align-self:start;font-weight:600;background:#f9fbf9;color:#23312c;border-radius:7px;padding:4px 12px;font-size:16px;max-width:100%;overflow-wrap:anywhere}
+.ep .serif{font-size:clamp(21px,2.4vw,30px);line-height:1.3}.ep small{display:block;font-size:15px;margin-top:6px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:clamp(34px,4vw,48px)}
+.facts dt{font-size:clamp(28px,3vw,38px);line-height:1.2}.facts dd{color:var(--mute);font-size:16px;margin-top:4px}
 
-  /* formats */
-  .formats-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
-  .fmt-list{list-style:none;margin:0;padding:6px 0}
-  .fmt-list li{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}
-  .fmt-list li:last-child{border-bottom:0}
-  .fmt-list .n{width:44px;height:44px;border-radius:13px;background:var(--blush);color:var(--rose);display:grid;place-items:center}
-  .fmt-list .n svg{width:20px;height:20px}
-  .fmt-list b{display:block;font-size:16px}
-  .fmt-list span{display:block;font-size:13.5px;color:var(--ink-2)}
-  .fmt-list .rate{text-align:right;font-size:12px;color:var(--ink-3);font-weight:700}
-  .fmt-list .rate .ph{display:block;margin-top:4px;font-size:12.5px}
-  .shows{padding:26px}
-  .shows h3{font-size:20px;font-weight:800;margin:10px 0 16px}
-  .show-row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line)}
-  .show-row:first-of-type{border-top:0;padding-top:0}
-  .show-row .tag{flex:none;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:7px;padding:4px 8px;margin-top:2px}
-  .show-row .tag.tv{background:var(--rose)}
-  .show-row b{display:block;font-size:15px}
-  .show-row span{display:block;font-size:13.5px;color:var(--ink-2)}
-  .show-row .bn{font-family:var(--bn);font-size:14.5px}
-  .somoy{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;margin:4px 0 14px;padding:12px;border-radius:var(--radius-sm);background:var(--blush)}
-  .somoy img{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
-  .somoy b{font-size:14px;display:block}
-  .somoy span{font-size:12.5px;color:var(--ink-2)}
-  @media (max-width:900px){.formats-grid{grid-template-columns:1fr}}
-  @media (max-width:520px){.fmt-list li{grid-template-columns:40px 1fr;padding:16px 18px}.fmt-list .rate{grid-column:2;text-align:left}.fmt-list .rate .ph{display:inline-block;margin:0 0 0 6px}.somoy{grid-template-columns:110px 1fr}.somoy img{width:110px}}
+/* host */
+.list li{display:grid;grid-template-columns:132px minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.list img{aspect-ratio:16/9;border-radius:6px}.list h4+p{color:var(--mute);font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(34px,5vw,68px);align-items:start}
+.panel{background:var(--card);border-radius:14px;padding:clamp(22px,2.6vw,32px)}
+.panel blockquote{font-size:25px;line-height:1.35}
+.panel ul{margin-top:18px}.panel li{padding:11px 0;border-top:1px solid var(--line)}
+.award .w{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.award{background:var(--wall2)}
+.award li,.award dl div{padding:12px 0;border-top:1px solid var(--line)}.award ul,.award dl{margin-top:18px}
+.award dt{font-size:15px;color:var(--mute)}.award dd{font-weight:600;display:flex;flex-wrap:wrap;gap:0 18px;align-items:center}
+.award dd button{font-weight:600;color:var(--leaf);text-decoration:underline;text-underline-offset:4px;min-height:44px}
 
-  /* recognition */
-  .award{display:grid;grid-template-columns:300px 1fr;overflow:hidden}
-  .award .ph-img{background:#2b1418}
-  .award .ph-img img{width:100%;height:100%;max-height:420px;object-fit:cover;object-position:center 20%}
-  .award .in{padding:36px 40px;display:flex;flex-direction:column;justify-content:center}
-  .award h3{font-size:clamp(24px,2.8vw,34px);font-weight:800;margin:12px 0 18px}
-  .trophies{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
-  .trophy{padding:18px;border-radius:var(--radius-sm);background:var(--blush);border:1px solid var(--blush-2)}
-  .trophy small{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--rose-ink)}
-  .trophy b{display:block;font-size:19px;font-weight:800;margin-top:6px;letter-spacing:-.01em}
-  .award p{margin:0;color:var(--ink-2);font-size:14.5px}
-  @media (max-width:820px){.award{grid-template-columns:1fr}.award .ph-img img{max-height:360px}.award .in{padding:26px 22px}}
-  @media (max-width:420px){.trophies{grid-template-columns:1fr}}
+/* brief */
+.brief .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+form .full{grid-column:1/-1}
+label,legend{font-weight:600;font-size:16px}
+label input,label select,label textarea{display:block;margin-top:6px;width:100%;min-height:50px;border-radius:10px;border:1px solid #84978d;background:var(--card);padding:11px 14px;font-weight:400;font-size:17px}
+label textarea{min-height:96px;resize:vertical}
+fieldset .row{margin-top:8px}
+.cue{position:sticky;top:88px;background:#fcfdfb;color:#23312c;border-radius:14px;padding:26px 28px 24px;box-shadow:0 16px 34px var(--shadow)}
+.cue header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #96495f;padding-bottom:12px}
+.cue header b{font-size:22px;font-weight:400}.cue header span,.cue .s{color:#5a6a63;font-size:15px}
+.cue dl{margin-top:6px}.cue dl div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid #dfe7e2}
+.cue dt{color:#5a6a63;font-size:15px}.cue dd{font-weight:500;overflow-wrap:anywhere}.cue .no{color:#66756e;font-weight:400}
+.cue .acts{margin-top:20px}.cue .btn{background:#2e5f52;color:#fff}.cue .btn.q{background:none;color:#2e5f52;box-shadow:inset 0 0 0 1.5px #2e5f52}
+.cue output{display:block;margin-top:12px;font-size:15px;min-height:25px}.cue :focus-visible{outline-color:#2e5f52}
+.foot{padding:0 0 40px;background:var(--floor);transition:background .5s}
+.foot .w{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-top:22px}.foot a{display:inline-flex;align-items:center;min-height:44px}.foot span{margin-right:auto}
 
-  /* contact */
-  .contact{background:var(--ink);color:#f3efef;padding:80px 0}
-  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
-  .contact .label{color:#ff9aa8}
-  .contact h2{color:#fff;margin:12px 0 16px}
-  .contact p{color:#c9c3c4;margin:0 0 22px;max-width:440px}
-  .c-list{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-direction:column;gap:12px;font-size:14.5px}
-  .c-list li{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid #3a3d44}
-  .c-list span{color:#a8a3a5}
-  .c-list .ph{background:transparent;border-color:#8d5d65;color:#ffb3be}
-  .c-list a{color:#fff;font-weight:700;text-decoration:none}
-  .c-list a:hover{color:#ff9aa8}
-  .form{background:#fff;color:var(--ink);border-radius:26px;padding:30px}
-  .form h3{font-size:20px;font-weight:800;margin:0 0 18px}
-  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
-  .field label{font-size:12.5px;font-weight:700;color:var(--ink-2)}
-  .field input,.field select,.field textarea{font:inherit;font-size:15px;padding:12px 14px;border-radius:12px;border:1px solid #dccfcd;background:#fffdfd;color:var(--ink);width:100%}
-  .field textarea{min-height:110px;resize:vertical}
-  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--rose);outline-offset:1px;border-color:transparent}
-  .pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-  .pills label{cursor:pointer}
-  .pills input{position:absolute;opacity:0;pointer-events:none}
-  .pills span{display:inline-block;padding:7px 13px;border-radius:999px;border:1px solid #dccfcd;font-size:13px;font-weight:700;color:var(--ink-2);transition:background .15s}
-  .pills input:checked+span{background:var(--rose);border-color:var(--rose);color:#fff}
-  .pills input:focus-visible+span{outline:3px solid var(--rose);outline-offset:2px}
-  .form-note{display:none;margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--rose-soft);color:var(--rose-ink);font-size:14px;font-weight:600}
-  .form-note.show{display:block}
-  @media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
-  @media (max-width:520px){.row2{grid-template-columns:1fr}.form{padding:22px 18px}}
+dialog{border:0;border-radius:16px;padding:0;width:min(860px,100% - 32px);max-height:calc(100dvh - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(20,34,29,.62)}
+.post{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.post img{height:100%;max-height:640px;aspect-ratio:3/4}
+.post>div{padding:26px;display:flex;flex-direction:column;gap:10px}
+.post .cap{font-size:21px;line-height:1.5}
+.post .nav{margin-top:auto;display:flex;gap:8px;padding-top:16px}.post .nav .sq:last-child{margin-left:auto}
+.vid{padding:16px}.vid .screen{border-radius:10px}.vid>div:last-child{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:14px 4px 0}
 
-  footer{padding:28px 0;background:#1b1c20;color:#a39ea0;font-size:13px}
-  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  footer b{color:#fff}
+.kit{display:none}
+body a.smp-back{background:var(--card);color:var(--ink);font-weight:600;box-shadow:0 0 0 1px var(--line)}
+body nav.smp-end{background:#1d2b26}
 
-  .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-  .reveal.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+@media(max-width:1060px){.bar nav{display:none}.hang{grid-template-columns:repeat(3,minmax(0,1fr))}.beats{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}.award .w{grid-template-columns:minmax(0,230px) minmax(0,1fr)}.award .w>:last-child{grid-column:1/-1}}
+@media(max-width:820px){
+ .hero .w{grid-template-columns:minmax(0,1fr);gap:26px}.hello{padding:28px 0 0}.hello .lead{font-size:18px;margin-top:12px}.nums{margin-top:22px;gap:10px 24px}.nums dt{font-size:25px}.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.nums dd{line-height:1.4}
+ .scene{aspect-ratio:350/405;width:min(100%,520px);margin-inline:auto}
+ .f1{--t:3%;--s:29%}.f2{--x:32%;--t:3%;--s:21%}.f3{--x:32%;--t:23%;--s:21%}.pend{--x:60%;--t:-4%;--s:15%}.cord{display:none}.win{--x:66%;--t:2%;--s:34%}
+ .tri{--s:19%;--b:3%}.chair{--x:18%;--s:36%;--b:2%}.mic{--x:55%;--s:11%;--b:3%}.table{--x:67%;--s:33%;--b:4%}.orch{display:none!important}.cup{--x:68%;--b:15.6%;--s:10.5%}.phone{--x:83%;--b:15.6%;--s:15.5%}
+ .floor{height:52px}.scene i{padding:2px 6px}
+ .part .w,.tvs,.turn .w,.make,.two,.award .w,.brief .grid{grid-template-columns:minmax(0,1fr)}
+ .say{min-height:0}
+ .sig{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}.sig li:first-child{grid-column:1/-1}
+ .hang{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}
+ .award .frame{width:min(100%,280px)}
+ .cue{position:static}
+ .post{grid-template-columns:minmax(0,1fr)}.post img{aspect-ratio:1;max-height:none;height:auto;object-position:50% 25%}
+}
+@media(max-width:560px){form,.beats,.facts{grid-template-columns:minmax(0,1fr)}.beats,.facts{gap:22px}.bar .w{gap:8px}.bar .me{font-size:19px}.sides a{padding:14px}.sides b{font-size:19px}.list li{grid-template-columns:104px minmax(0,1fr);gap:4px 14px}.list .chip{grid-column:2;justify-self:start;margin-top:4px}.cue{padding:22px 20px}.acts .btn{flex:1 1 auto}.ep{aspect-ratio:4/3.4}}
+@media(max-width:380px){.bar .me{font-size:17px}.bar .btn{padding:0 13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* the media kit: one A4 page, also used to make the PDF */
+@page{size:A4;margin:0}
+@media print{
+ body{background:#fff}body>*:not(#app),#app>*:not(.kit){display:none!important}
+ .kit{display:block;width:210mm;height:296mm;padding:14mm 16mm;background:#edf2ef;color:#23312c;font-size:10.8pt;line-height:1.46;-webkit-print-color-adjust:exact;print-color-adjust:exact;overflow:hidden}
+ .kit .top{display:grid;grid-template-columns:1fr 56mm;gap:10mm;align-items:end}.kit h1{font-size:38pt}.kit .top img{aspect-ratio:4/5;border:2.5mm solid #a88a70}
+ .kit .n{display:flex;justify-content:space-between;gap:8mm;margin:6mm 0;padding:4mm 0;border-block:.4mm solid #b9d0c5}.kit .n b{display:block;font-size:19pt;font-weight:400;line-height:1.2}
+ .kit .cols{display:grid;grid-template-columns:1fr 1fr;gap:10mm}.kit h2{font-size:17pt;color:#2e5f52;margin-bottom:2mm}.kit li{padding:1.3mm 0;border-top:.2mm solid #c3d1c9}.kit .m{color:#4e5e57}
+ .kit .end{margin-top:6mm;background:#2e5f52;color:#fff;padding:4mm 6mm;border-radius:2mm}
+}
 </style>
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#e8eeea">
 <link rel="icon" href="/smita-samples/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Smita Chowdhury · Brand Room">
-<meta property="og:description" content="A clean media kit for brands and agencies: your numbers, campaigns and an inquiry form.">
+<meta property="og:description" content="A calm garden room with two sides of you: the content creator with her popular vox pops, and the MC and host. Visitors can play your street quiz and write you a brief.">
 <meta property="og:image" content="https://mubasshiraafia.github.io/smita-samples/thumbs/brand-room.jpg">
 <style>
 .smp-back,.smp-end,.smp-end *{all:revert;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -290,448 +234,287 @@
 @media print{.smp-back,.smp-end{display:none}}</style>
 </head>
 <body>
-
-<nav class="nav" aria-label="Main">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Smita Chowdhury, back to top">
-      <span class="mono">S<span>C</span></span>
-      <span><b>Smita Chowdhury</b><small>Brand Room · Media kit</small></span>
-    </a>
-    <ul>
-      <li><a href="#reach">Reach</a></li>
-      <li><a href="#brands">Brands</a></li>
-      <li><a href="#work">Campaigns</a></li>
-      <li><a href="#formats">Formats</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a class="btn btn-rose" href="#contact" data-pdf>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
-      <span>Media kit <span class="t-long">[PDF]</span></span>
-    </a>
-  </div>
-</nav>
-
-<main id="top">
-
-<header class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="chip">
-        <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>
-        Verified on Instagram · @smita_lizz
-      </span>
-      <h1>Smita <em>Chowdhury</em></h1>
-      <div class="bn-name" lang="bn">স্মিতা চৌধুরী · Host, Emcee &amp; Influencer</div>
-      <p class="lede">An anchor turned entertainer who sells with a smile. <strong>Officially named “Best Brand Promoter”</strong> at the Honda presents Content Creator Award 2026: phones, telecom, FMCG, auto and payments, told in Bangla and English through couple comedy, glam and live hosting.</p>
-      <div class="cta">
-        <a class="btn btn-rose" href="#contact">Start a collab
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="#work">See campaigns</a>
-      </div>
-      <div class="qstats" role="list">
-        <div class="qstat" role="listitem"><b>144K</b><span>Instagram followers</span></div>
-        <div class="qstat" role="listitem"><b>1,172</b><span>Instagram posts</span></div>
-        <div class="qstat" role="listitem"><b>2</b><span>Awards, Jan 2026</span></div>
-      </div>
-    </div>
-
-    <div class="hero-visual">
-      <div class="hero-photo">
-        <img src="/smita-samples/assets/achievements.jpg" alt="Smita Chowdhury in a black sequinned dress holding a trophy at an awards night, with her husband Utsho kissing her cheek" loading="eager">
-      </div>
-      <div class="float post" aria-hidden="true">
-        <span class="label">Top post</span>
-        <q>Honey it’s my ERA …</q>
-        <div class="meta"><span><i>♥</i> 3,278</span><span>87 comments</span></div>
-      </div>
-      <div class="float award">
-        <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span>
-        <span><b>Best Brand Promoter</b><span>Honda presents Content Creator Award 2026</span></span>
-      </div>
-    </div>
-  </div>
-</header>
-
-<!-- Platforms -->
-<section class="platforms" id="reach" aria-labelledby="reach-h">
-  <div class="wrap">
-    <h2 id="reach-h" class="label" style="font-size:11.5px;margin-bottom:14px">Where her audience is · as shown 14 Dec 2026</h2>
-    <div class="plat-grid">
-      <a class="card plat reveal" href="https://www.instagram.com/smita_lizz/" target="_blank" rel="noopener">
-        <div class="plat-top">
-          <span class="plat-name"><span class="plat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span>Instagram<span class="plat-handle" style="display:block">@smita_lizz · verified</span></span></span>
-          <span class="plat-arrow" aria-hidden="true">↗</span>
-        </div>
-        <div class="plat-nums"><div><b>144K</b><span>followers</span></div><div class="sm"><b>1,172</b><span>posts</span></div></div>
-        <p>Main channel: reels, couple sketches, brand campaigns and event looks.</p>
-      </a>
-      <a class="card plat reveal" href="https://www.threads.com/@smita_lizz" target="_blank" rel="noopener">
-        <div class="plat-top">
-          <span class="plat-name"><span class="plat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 8.5C16.2 5.8 14.3 4 11.8 4 8 4 5.5 7.2 5.5 12s2.5 8 6.3 8c3 0 5.2-1.7 5.2-4.4 0-2.4-1.9-3.9-4.7-3.9-2 0-3.3 1-3.3 2.4 0 1.3 1.1 2.1 2.6 2.1 2.6 0 3.7-2.2 3.7-5.6"/></svg></span><span>Threads<span class="plat-handle" style="display:block">@smita_lizz · Fashion/Entertainment</span></span></span>
-          <span class="plat-arrow" aria-hidden="true">↗</span>
-        </div>
-        <div class="plat-nums"><div><b>33.6K</b><span>followers</span></div></div>
-        <p>Every reel and campaign post is cross-posted here.</p>
-      </a>
-      <a class="card plat reveal" href="https://www.youtube.com/@hellowithsmita" target="_blank" rel="noopener">
-        <div class="plat-top">
-          <span class="plat-name"><span class="plat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor"/></svg></span><span>YouTube<span class="plat-handle" style="display:block">Hello with Smita</span></span></span>
-          <span class="plat-arrow" aria-hidden="true">↗</span>
-        </div>
-        <div class="plat-nums"><div><b>7.98K</b><span>subscribers</span></div><div class="sm"><b>48</b><span>videos</span></div></div>
-        <p>Interviews, the FIFA and T20 World Cup quiz series, and her anchoring work.</p>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- About bento -->
-<section aria-labelledby="about-h">
-  <div class="wrap">
-    <div class="bento">
-      <article class="card b-about reveal">
-        <span class="label">About</span>
-        <h3 id="about-h">“Anchoring is my profession. Now I became entertainer.”</h3>
-        <p>Smita started as a host and emcee, and still is one: she holds the stage at events and award nights. On Instagram she became an entertainer who “promotes things in decent, entertaining ways”: Bangla couple comedy with her husband Utsho, glam red-carpet looks, and product stories that feel like part of the joke.</p>
-        <p>Phones, telecom, milk, sneakers, cars and cards turn up inside her own life and jokes, not as separate ads.</p>
-        <div class="tags"><span>Host &amp; Emcee</span><span>Couple comedy</span><span>Fashion / Entertainment</span><span>Bangla + English</span><span>Bangladesh</span></div>
-      </article>
-
-      <article class="card b-couple reveal">
-        <img src="/smita-samples/assets/utsho-abdar.jpg" alt="Utsho combing Smita's hair while she sits on the floor in an orange saree, a scene from their comedy reel" loading="lazy">
-        <div class="in">
-          <div>
-            <span class="label">Smita × Utsho</span>
-            <h3>The couple sketches</h3>
-          </div>
-          <p class="bn-cap" lang="bn">“উৎসের কিছু কিছু আবদারে আমি খুব বিপদে পরি। 😔😔”</p>
-          <span class="stat">Reel · 4 Dec 2026 · 341 likes · 7 comments</span>
-        </div>
-      </article>
-
-      <article class="card b-quote reveal">
-        <span class="label">In her words</span>
-        <blockquote>Hard work, honesty, and merit never go in vain.</blockquote>
-        <cite>From her award post, 8 Jan 2026</cite>
-      </article>
-
-      <article class="card b-host reveal">
-        <div class="ring"><img src="/smita-samples/assets/avatar.jpg" alt="Smita Chowdhury kissing her Content Creator award trophy" loading="lazy"></div>
-        <div>
-          <span class="label">On stage &amp; on screen</span>
-          <h3>Host of “Hello with Smita”</h3>
-          <p>Her own interview series, the FIFA and T20 World Cup quiz shows, and TV interviews on Somoy TV and Green Entertainment. She brings a live-host's timing to every 30-second reel.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Brands -->
-<section class="brands" id="brands" aria-labelledby="brands-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="label">Brand experience</span>
-        <h2 id="brands-h" style="margin-top:10px">Brands she has worked with</h2>
-        <p class="muted">From her Instagram story highlights and campaign posts. Names are shown as text only.</p>
-      </div>
-    </div>
-    <div class="cats">
-      <div class="cat reveal">
-        <span class="label">Smartphones</span>
-        <div class="marks">
-          <span class="mark"><img src="/smita-samples/assets/hl-vivo.jpg" alt="" loading="lazy">vivo</span>
-          <span class="mark"><img src="/smita-samples/assets/hl-oppo.jpg" alt="" loading="lazy">OPPO</span>
-          <span class="mark"><img src="/smita-samples/assets/hl-tecno.jpg" alt="" loading="lazy">TECNO BD</span>
-        </div>
-      </div>
-      <div class="cat reveal">
-        <span class="label">Telecom</span>
-        <div class="marks"><span class="mark">Robi</span></div>
-      </div>
-      <div class="cat reveal">
-        <span class="label">FMCG &amp; beverages</span>
-        <div class="marks">
-          <span class="mark"><img src="/smita-samples/assets/hl-coke.jpg" alt="" loading="lazy">Coca-Cola</span>
-          <span class="mark nothumb">PRAN Milk</span>
-        </div>
-      </div>
-      <div class="cat reveal">
-        <span class="label">Automotive</span>
-        <div class="marks"><span class="mark"><img src="/smita-samples/assets/hl-byd.jpg" alt="" loading="lazy">BYD</span></div>
-      </div>
-      <div class="cat reveal">
-        <span class="label">Payments</span>
-        <div class="marks"><span class="mark nothumb">Mastercard</span></div>
-      </div>
-      <div class="cat reveal">
-        <span class="label">Retail &amp; lifestyle</span>
-        <div class="marks">
-          <span class="mark nothumb">SPLAYD</span>
-          <span class="mark nothumb">Porcelaina</span>
-        </div>
-      </div>
-      <div class="cat reveal">
-        <span class="label">Health &amp; beauty</span>
-        <div class="marks">
-          <span class="mark"><img src="/smita-samples/assets/hl-bioxin.jpg" alt="" loading="lazy">Bioxin</span>
-          <span class="mark"><img src="/smita-samples/assets/hl-beauty.jpg" alt="" loading="lazy">Beauty orders</span>
-        </div>
-      </div>
-      <div class="cat reveal">
-        <span class="label">Collabs</span>
-        <div class="marks"><span class="mark"><img src="/smita-samples/assets/hl-legends.jpg" alt="" loading="lazy">Legends collab</span></div>
-      </div>
-      <div class="cat reveal">
-        <span class="label">Your brand</span>
-        <div class="marks"><span class="mark nothumb" style="background:#fff;border:1px dashed #d9a7ae;color:var(--rose-ink)">[Next campaign]</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Campaign cases -->
-<section id="work" aria-labelledby="work-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="label">Campaign cases</span>
-        <h2 id="work-h" style="margin-top:10px">How the work looks in the feed</h2>
-        <p class="muted">Real posts with the engagement Instagram showed on 14 Dec 2026.</p>
-      </div>
-      <a class="btn btn-ghost" href="https://www.instagram.com/smita_lizz/" target="_blank" rel="noopener">Full feed on Instagram ↗</a>
-    </div>
-    <div class="cases">
-      <article class="card case reveal">
-        <div class="case-img"><img src="/smita-samples/assets/skit-vivo.jpg" alt="A man eating rice alone at a dining table, a scene from Smita's vivo Y500 comedy reel" loading="lazy"><span class="fmt">Reel</span></div>
-        <div class="case-body">
-          <span class="case-brand">vivo · Y500</span>
-          <p class="bn" lang="bn">“তোমার গার্লফেন্ড কিংবা বউয়ের কি রাগ কমছেই না??”</p>
-          <span class="what">A couple-comedy sketch, with the phone as the punchline. #FunNeverStops</span>
-          <div class="case-foot"><span>8 Jul 2026</span><span class="eng"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.3C1.2 8.4 3.4 5 6.8 5c2 0 3.6 1.1 5.2 3 1.6-1.9 3.2-3 5.2-3 3.4 0 5.6 3.4 4.3 6.7C19.5 16.4 12 21 12 21Z"/></svg>3,079</span><span>33 💬</span></span></div>
-        </div>
-      </article>
-      <article class="card case reveal">
-        <div class="case-img"><img src="/smita-samples/assets/pran-vote.jpg" alt="Smita in a blue printed shirt, smiling and holding a phone against a marble wall: the cover of her PRAN Milk voting reel" loading="lazy"><span class="fmt">Reel</span></div>
-        <div class="case-body">
-          <span class="case-brand">PRAN Milk · Khati Khamari</span>
-          <p class="bn" lang="bn">“চলেন না প্রদীপ দাদাকে প্রাণ মিল্ক খাঁটি খামারির, ২০২৬ এর বিজয়ী করে দেই”</p>
-          <span class="what">A voting drive for a farmer nominee: she walks viewers through the free voting process.</span>
-          <div class="case-foot"><span>29 Nov 2026</span><span class="eng"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.3C1.2 8.4 3.4 5 6.8 5c2 0 3.6 1.1 5.2 3 1.6-1.9 3.2-3 5.2-3 3.4 0 5.6 3.4 4.3 6.7C19.5 16.4 12 21 12 21Z"/></svg>191</span><span>9 💬</span></span></div>
-        </div>
-      </article>
-      <article class="card case reveal">
-        <div class="case-img"><img src="/smita-samples/assets/splayd.jpg" alt="Smita in a leopard print dress beside a wall of sneakers and a SPLAYD 12.12 mega sale banner" loading="lazy" style="object-position:62% center"><span class="fmt">Photo</span></div>
-        <div class="case-body">
-          <span class="case-brand">SPLAYD · 12.12 sale</span>
-          <p>“Oh my god SPLAYD is giving flat 50% discounts on their sneakers 🙀 … HURRYY!!! Only 8 hours left.”</p>
-          <span class="what">An in-store, time-limited sale push with the link in comments.</span>
-          <div class="case-foot"><span>12 Dec 2026</span><span class="eng"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.3C1.2 8.4 3.4 5 6.8 5c2 0 3.6 1.1 5.2 3 1.6-1.9 3.2-3 5.2-3 3.4 0 5.6 3.4 4.3 6.7C19.5 16.4 12 21 12 21Z"/></svg>64</span><span>5 💬</span></span></div>
-        </div>
-      </article>
-      <article class="card case reveal">
-        <div class="case-img"><img src="/smita-samples/assets/throne-mastercard.jpg" alt="Smita in a maroon dress seated on an ornate black and gold throne under festive decorations" loading="lazy" style="object-position:center 60%"><span class="fmt">Reel</span></div>
-        <div class="case-body">
-          <span class="case-brand">Mastercard · Chattogram</span>
-          <p class="bn" lang="bn">“ফাইনালি, চট্টগ্রামে পরিবার আর বন্ধুদের সাথে ভালো সময় কাটানোর জায়গা। মাস্টারকার্ডে মালদ্বীপ যাওয়ার সুযোগ।”</p>
-          <span class="what">A venue launch, with a Mastercard Maldives-trip offer.</span>
-          <div class="case-foot"><span>13 Dec 2026</span><span class="eng"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.3C1.2 8.4 3.4 5 6.8 5c2 0 3.6 1.1 5.2 3 1.6-1.9 3.2-3 5.2-3 3.4 0 5.6 3.4 4.3 6.7C19.5 16.4 12 21 12 21Z"/></svg>64</span><span>3 💬</span></span></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Chart -->
-<section style="padding-top:0" aria-labelledby="chart-h">
-  <div class="wrap">
-    <div class="card chart-card reveal">
-      <div class="chart-side">
-        <span class="label">Feed performance</span>
-        <h3 id="chart-h">Likes on her 12 most visible posts</h3>
-        <p>The posts on her public Instagram grid, newest first. Her two biggest are a glam carousel (3,278 likes) and a vivo comedy reel (3,079 likes), so branded work can perform as well as her personal posts.</p>
-        <div class="legend">
-          <span><i aria-hidden="true"></i>Personal, glam &amp; comedy</span>
-          <span><i class="alt" aria-hidden="true"></i>Branded or campaign post</span>
-        </div>
-      </div>
-      <ol class="bars" id="bars" aria-label="Likes per post"></ol>
-      <p class="chart-src">Source: like and comment counts as shown on instagram.com/smita_lizz, 14 Dec 2026. Reach, impressions and audience data: <span class="ph">[from Instagram Insights]</span></p>
-    </div>
-  </div>
-</section>
-
-<!-- Formats + shows -->
-<section id="formats" style="background:var(--blush)" aria-labelledby="formats-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="label">What she offers</span>
-        <h2 id="formats-h" style="margin-top:10px">Formats &amp; rates</h2>
-        <p class="muted">Every package is built around your brief. Rates are shared on request.</p>
-      </div>
-    </div>
-    <div class="formats-grid">
-      <div class="card reveal">
-        <ul class="fmt-list">
-          <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="m10.5 9.5 4 2.5-4 2.5v-5Z" fill="currentColor"/></svg></span><div><b>Instagram Reels</b><span>Product stories, unboxings, launch and sale pushes</span></div><div class="rate">Rate<span class="ph">[on request]</span></div></li>
-          <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 20c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5M13 15.4c1-.3 1.9-.4 3-.4 2.7 0 4.9 1.7 5.5 5"/></svg></span><div><b>Couple comedy sketches</b><span>Scripted Bangla skits with Utsho, with the product written into the joke</span></div><div class="rate">Rate<span class="ph">[on request]</span></div></li>
-          <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v4"/></svg></span><div><b>Event hosting / emcee</b><span>Launches, award nights and brand events, in Bangla and English</span></div><div class="rate">Rate<span class="ph">[on request]</span></div></li>
-          <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 0 1 5 .9c0 1.8-2.5 2.2-2.5 3.9M12 17h.01"/></svg></span><div><b>Quiz shows</b><span>Sponsored quiz series in the style of her FIFA and T20 World Cup quizzes</span></div><div class="rate">Rate<span class="ph">[on request]</span></div></li>
-          <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><div><b>Interviews</b><span>Talk-format episodes in the style of “Hello with Smita”</span></div><div class="rate">Rate<span class="ph">[on request]</span></div></li>
-        </ul>
-      </div>
-
-      <div class="card shows reveal">
-        <span class="label">Shows &amp; media</span>
-        <h3>On screen</h3>
-        <a class="somoy" href="https://www.youtube.com/watch?v=kb3RZZIYYwo" target="_blank" rel="noopener" style="text-decoration:none">
-          <img src="/smita-samples/assets/somoy-interview.jpg" alt="Thumbnail of Smita Chowdhury's Somoy TV interview" loading="lazy">
-          <span><b>Somoy TV · Somoy Entertainment</b><span class="bn" lang="bn" style="display:block;font-family:var(--bn)">দেশের যুবকদের হৃদয় ভেঙে উৎস আমাকে বিয়ে করেছে</span><span>124K views ↗</span></span>
-        </a>
-        <div class="show-row"><span class="tag">Own</span><div><b>Hello with Smita, Season 1</b><span>Her interview series on YouTube</span></div></div>
-        <div class="show-row"><span class="tag">Own</span><div><b>FIFA World Cup Quiz</b><span>Multi-episode quiz series, 2026</span></div></div>
-        <div class="show-row"><span class="tag">Own</span><div><b>T20 World Cup Quiz</b><span class="bn" lang="bn">ক্রিকেটের মজা কুইজের সাথে · 9+ parts</span></div></div>
-        <div class="show-row"><span class="tag tv">TV</span><div><b>Green Entertainment</b><span class="bn" lang="bn">বিয়ের পরে জীবন বদলে যায় · স্বামীর কোন দিকটি খারাপ লাগে স্মিতার?</span></div></div>
-        <div class="show-row"><span class="tag tv">Live</span><div><b>Ehtesham’s Studio</b><span>Presented by The Autograph</span></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Recognition -->
-<section aria-labelledby="award-h">
-  <div class="wrap">
-    <article class="card award reveal">
-      <div class="ph-img"><img src="/smita-samples/assets/award-honda.jpg" alt="Smita in a sequinned maroon outfit kissing a golden trophy at the Content Creator Award stage" loading="lazy"></div>
-      <div class="in">
-        <span class="label">Recognition · January 2026</span>
-        <h3 id="award-h">Honda presents Content Creator Award 2026</h3>
-        <div class="trophies">
-          <div class="trophy"><small>Winner</small><b>Popular Content Creator</b></div>
-          <div class="trophy"><small>Winner</small><b>Best Brand Promoter</b></div>
-        </div>
-        <p>Organised by Media Graphy. In her words: “Thanks to all the judges for marking me the highest and to the people who voted me over the night crazily. You guys are my power 💪🏼” · 352 likes · 25 comments</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- Contact -->
-<section class="contact" id="contact" aria-labelledby="contact-h">
-  <div class="wrap contact-grid">
-    <div>
-      <span class="label">Collab inquiry</span>
-      <h2 id="contact-h">Let’s put your brand in the next reel.</h2>
-      <p>Send a short brief: product, timeline and the format you have in mind. Her team replies with ideas and rates.</p>
-      <ul class="c-list">
-        <li><span>Email</span><b class="ph">[email]</b></li>
-        <li><span>WhatsApp</span><b class="ph">[WhatsApp]</b></li>
-        <li><span>Manager</span><b class="ph">[manager name]</b></li>
-        <li><span>Instagram</span><a href="https://www.instagram.com/smita_lizz/" target="_blank" rel="noopener">@smita_lizz ↗</a></li>
-        <li><span>YouTube</span><a href="https://www.youtube.com/@hellowithsmita" target="_blank" rel="noopener">@hellowithsmita ↗</a></li>
-        <li><span>Facebook</span><b class="ph">[Facebook page]</b></li>
-      </ul>
-      <button class="btn btn-rose" type="button" data-pdf>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
-        Download media kit [PDF]
-      </button>
-    </div>
-
-    <form class="form" id="inq" novalidate>
-      <h3>Tell us about your campaign</h3>
-      <div class="row2">
-        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" placeholder="Full name"></div>
-        <div class="field"><label for="f-brand">Brand / agency</label><input id="f-brand" name="brand" autocomplete="organization" placeholder="Company"></div>
-      </div>
-      <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@brand.com"></div>
-      <fieldset style="border:0;padding:0;margin:0 0 4px">
-        <legend class="field" style="margin-bottom:8px;font-size:12.5px;font-weight:700;color:var(--ink-2)">Formats you're interested in</legend>
-        <div class="pills">
-          <label><input type="checkbox" name="fmt" value="reel" checked><span>Reels</span></label>
-          <label><input type="checkbox" name="fmt" value="sketch"><span>Couple sketch</span></label>
-          <label><input type="checkbox" name="fmt" value="host"><span>Event hosting</span></label>
-          <label><input type="checkbox" name="fmt" value="quiz"><span>Quiz show</span></label>
-          <label><input type="checkbox" name="fmt" value="interview"><span>Interview</span></label>
-        </div>
-      </fieldset>
-      <div class="row2">
-        <div class="field"><label for="f-when">Timeline</label>
-          <select id="f-when" name="when"><option>This month</option><option>Next 1 to 3 months</option><option>Later / not sure</option></select></div>
-        <div class="field"><label for="f-budget">Budget</label>
-          <select id="f-budget" name="budget"><option>[ranges to be set]</option></select></div>
-      </div>
-      <div class="field"><label for="f-msg">Brief</label><textarea id="f-msg" name="msg" placeholder="Product, key message, launch date…"></textarea></div>
-      <button class="btn btn-rose" type="submit" style="width:100%;justify-content:center">Send inquiry</button>
-      <p class="form-note" id="note" role="status" aria-live="polite">This is a sample design, so nothing was sent. On the live site this form will go to <span class="ph">[email / WhatsApp]</span>.</p>
-    </form>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <span><b>Smita Chowdhury</b> · <span lang="bn" class="bn">স্মিতা চৌধুরী</span> · Host · Emcee · Influencer</span>
-    <span>Sample design 6: “Brand Room” · numbers as shown on 14 Dec 2026</span>
-  </div>
-</footer>
-
+<div id="app"></div>
+<dialog id="post" aria-label="Details"></dialog>
 <script>
-  // Likes across the 12 posts on her public grid (newest first). Values from Instagram, 14 Dec 2026.
-  const posts = [
-    {t:"Mastercard · Chattogram", d:"13 Dec 2026", f:"Reel", l:64, c:3, brand:true},
-    {t:"Nature’s mood swing", d:"12 Dec 2026", f:"Reel", l:550, c:4},
-    {t:"SPLAYD 12.12 sale", d:"12 Dec 2026", f:"Photo", l:64, c:5, brand:true},
-    {t:"The punishment sketch", d:"9 Dec 2026", f:"Reel", l:330, c:7},
-    {t:"PRAN Milk · THE END", d:"7 Dec 2026", f:"Reel", l:264, c:6, brand:true},
-    {t:"Utsho’s requests", d:"4 Dec 2026", f:"Reel", l:341, c:7},
-    {t:"PRAN Milk · vote drive", d:"29 Nov 2026", f:"Reel", l:191, c:9, brand:true},
-    {t:"The danger is on", d:"27 Nov 2026", f:"Carousel", l:359, c:10},
-    {t:"Achievements unlocked", d:"25 Nov 2026", f:"Reel", l:154, c:11},
-    {t:"vivo Y500 sketch", d:"8 Jul 2026", f:"Reel", l:3079, c:33, brand:true},
-    {t:"Award gratitude post", d:"8 Jan 2026", f:"Photo", l:352, c:25},
-    {t:"Honey it’s my ERA …", d:"5 Jun 2025", f:"Carousel", l:3278, c:87}
-  ];
-  const max = Math.max(...posts.map(p => p.l));
-  document.getElementById('bars').innerHTML = posts.map(p => {
-    const w = Math.max(1.2, p.l / max * 100).toFixed(1);
-    const col = p.brand ? '#ec9aa6' : '#d6334a';
-    return `<li class="bar">
-      <span class="who"><b>${p.t}</b><small>${p.f} · ${p.d}</small></span>
-      <svg viewBox="0 0 100 10" preserveAspectRatio="none" role="img" aria-label="${p.t}: ${p.l.toLocaleString('en-US')} likes, ${p.c} comments">
-        <rect x="0" y="0" width="100" height="10" rx="1.5" fill="#f6ecea"/>
-        <rect x="0" y="0" width="${w}" height="10" rx="1.5" fill="${col}"/>
-      </svg>
-      <span class="val">${p.l.toLocaleString('en-US')}<small>${p.c} comments</small></span>
-    </li>`;
-  }).join('');
+{
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const E = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const keep = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
+const IG = 'https://www.instagram.com/smita_lizz/', TH = 'https://www.threads.com/@smita_lizz', YT = 'https://www.youtube.com/@hellowithsmita';
+const ext = 'target="_blank" rel="noopener"';
 
-  // Sample form
-  document.getElementById('inq').addEventListener('submit', e => {
-    e.preventDefault();
-    document.getElementById('note').classList.add('show');
-  });
-  // PDF placeholder
-  document.querySelectorAll('[data-pdf]').forEach(b => b.addEventListener('click', e => {
-    if (b.tagName === 'BUTTON') { e.preventDefault(); alert('Media kit PDF: [to be added]. This is a sample design.'); }
-  }));
+/* state */
+const st = { lang: keep.get('br-lang') === 'bn' ? 'bn' : 'en', light: keep.get('br-light') === 'evening' ? 'evening' : 'day', show: 'top', ep: 0, playing: false, q: 0, pick: -1, right: 0, kind: 'all', sort: 'new', all: false, topic: 'food', tq: 0, post: 0,
+  brief: { side: 'content', name: '', brand: '', product: '', when: '', event: '', date: '', place: '', note: '', formats: [] } };
+const t = (en, bn) => (st.lang === 'bn' ? bn : en);
+const d = (x) => (st.lang === 'bn' ? String(x).replace(/\d/g, (n) => '০১২৩৪৫৬৭৮৯'[n]) : String(x));
+const n = (x) => d(x.toLocaleString('en-US'));
+const cut = (x) => String(Math.floor(x * 10) / 10);
+const big = (v) => (st.lang === 'bn' ? (v >= 1e5 ? `${d(cut(v / 1e5))} লাখ` : `${d(Math.floor(v / 1e3))} হাজার`) : v >= 1e6 ? `${cut(v / 1e6)}M` : `${Math.floor(v / 1e3)}K`);
 
-  // Smooth anchor scrolling (JS, so programmatic scrolls stay instant)
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
-    const t = document.querySelector(a.getAttribute('href'));
-    if (t) { e.preventDefault(); t.scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); history.replaceState(null,'',a.getAttribute('href')); }
-  }));
+/* content: facts from ref/research-notes.md (Instagram 14 Dec 2026, YouTube 26 Dec 2026) */
+const HTP = ['Hajar Takar Proshno, Deepto TV', 'হাজার টাকার প্রশ্ন, দীপ্ত টিভি'], BOLD = ['Bold by Smita, 2023', 'Bold by Smita, ২০২৩'], SMASH = ['Study Smash, PFEC Global', 'Study Smash, PFEC Global'];
+const EPS = [
+  { id: 'x49db-h6Cdo', s: 'htp', of: HTP, name: ['Is mango our national fruit?', 'বাংলাদেশের জাতীয় ফল আম?'], v: 1211884 },
+  { id: 'XxVCQzA83no', s: 'htp', of: HTP, name: ['Smita gets caught out', 'ধরা খেলো স্মিতা!'], v: 857736 },
+  { id: '7wNO4eRjpc0', s: 'htp', of: HTP, name: ['Answer and win, episode 1', 'দাও জবাব পাও টাকা, পর্ব ১'], v: 570824 },
+  { id: 'jVkCjHQUA0s', s: 'htp', of: HTP, name: ['At the Deepto Award, episode 4', 'দীপ্ত অ্যাওয়ার্ডে, পর্ব ৪'], v: 390294 },
+  { id: 'vVEOR70cRpg', s: 'htp', of: HTP, name: ['The wrong word in the dictionary', 'ডিকশনারিতে কোন শব্দটি ভুল?'], v: 283432 },
+  { id: 'BXAIjzN3AEQ', s: 'htp', of: HTP, name: ['What day is it today?', 'আজ কি দিবস?'], v: 166640 },
+  { id: 'f6vy-gccDmY', s: 'bold', of: BOLD, name: ['World Cup street quiz, episode 4', 'বিশ্বকাপ স্ট্রিট কুইজ, পর্ব ৪'], v: 153406 },
+  { id: '9Z9_VCcMI1g', s: 'htp', of: HTP, name: ['25 days without sleep?', '২৫ দিন না ঘুমিয়ে বাঁচা সম্ভব?'], v: 141127 },
+  { id: 'OG8-mMhv1DQ', s: 'smash', of: SMASH, name: ['Campus quiz, episode 3', 'ক্যাম্পাস কুইজ, পর্ব ৩'], v: 87612 },
+  { id: 'XWYk8oTlhiE', s: 'bold', of: BOLD, name: ['Has the bird flown? Episode 5', 'গেলো উড়ে পাখি? পর্ব ৫'], v: 60034 },
+  { id: 'UvITvCoQS6E', s: 'htp', of: HTP, name: ['Is Pohela Boishakh in February?', 'পহেলা বৈশাখ কি ১৪ ফেব্রুয়ারি?'], v: 38317 },
+  { id: 'HVbf2h3foFc', s: 'smash', of: SMASH, name: ['Campus quiz, episode 4', 'ক্যাম্পাস কুইজ, পর্ব ৪'], v: 35669 },
+  { id: 'aYvXnrj20Cc', s: 'bold', of: BOLD, name: ['World Cup street quiz, episode 3', 'বিশ্বকাপ স্ট্রিট কুইজ, পর্ব ৩'], v: 29072 },
+  { id: 'COutBw8sPUw', s: 'bold', of: BOLD, name: ['He watches cricket for the heroine', 'নায়িকা দেখতে ক্রিকেট দেখেন উনি'], v: 16063 },
+];
+const SERIES = [['top', 'Most watched', 'সবচেয়ে বেশি দেখা'], ['htp', 'Hajar Takar Proshno', 'হাজার টাকার প্রশ্ন'], ['bold', 'Bold by Smita', 'Bold by Smita'], ['smash', 'Study Smash', 'Study Smash']];
+const eps = () => (st.show === 'top' ? EPS.slice(0, 7) : EPS.filter((e) => e.s === st.show));
+const TOTAL = EPS.reduce((a, e) => a + e.v, 0);
+const TURN = [
+  { ep: 'x49db-h6Cdo', q: ['What is the national fruit of Bangladesh?', 'বাংলাদেশের জাতীয় ফল কী?'], a: [['Mango', 'আম'], ['Jackfruit', 'কাঁঠাল'], ['Lychee', 'লিচু']], ok: 1 },
+  { ep: 'vVEOR70cRpg', q: ['Which word is always “wrong” in the dictionary?', 'ডিকশনারিতে কোন শব্দটি সবসময় “ভুল” লেখা থাকে?'], a: [['Dictionary', 'অভিধান'], ['None of them', 'কোনোটাই না'], ['The word “wrong”', '“ভুল” শব্দটাই']], ok: 2 },
+  { ep: 'BXAIjzN3AEQ', q: ['What do we celebrate on 16 December?', '১৬ ডিসেম্বর কী দিবস?'], a: [['Victory Day', 'বিজয় দিবস'], ['Independence Day', 'স্বাধীনতা দিবস'], ['Martyrs’ Day', 'শহীদ দিবস']], ok: 0 },
+  { ep: 'jVkCjHQUA0s', q: ['What do you buy for eating, but never eat?', 'কোন জিনিস খাওয়ার জন্য কেনা হয়, কিন্তু খাওয়া হয় না?'], a: [['Salt', 'লবণ'], ['A plate', 'থালা'], ['Ice', 'বরফ']], ok: 1 },
+  { ep: 'UvITvCoQS6E', q: ['When is Pohela Boishakh in Bangladesh?', 'বাংলাদেশে পহেলা বৈশাখ কবে?'], a: [['14 February', '১৪ ফেব্রুয়ারি'], ['1 January', '১ জানুয়ারি'], ['14 April', '১৪ এপ্রিল']], ok: 2 },
+];
+/* sample questions, written for this page */
+const TOPICS = [
+  ['food', 'Food', 'খাবার', [['Name five kinds of pitha in ten seconds.', 'দশ সেকেন্ডে পাঁচ রকম পিঠার নাম বলুন।'], ['Tea first or biscuit first?', 'আগে চা, না আগে বিস্কুট?']]],
+  ['phone', 'Phones', 'ফোন', [['Do you know your best friend’s number by heart?', 'সবচেয়ে কাছের বন্ধুর নম্বর মুখস্থ বলতে পারবেন?'], ['What was the last photo you took?', 'ফোনে শেষ ছবিটা কীসের তুলেছেন?']]],
+  ['cricket', 'Cricket', 'ক্রিকেট', [['How many balls are there in one T20 innings?', 'টি-টোয়েন্টির এক ইনিংসে কয় বল?'], ['One ball left, ten runs to win. What do you do?', 'এক বল বাকি, দরকার দশ রান। কী করবেন?']]],
+  ['study', 'Study', 'পড়াশোনা', [['What is the capital of Australia?', 'অস্ট্রেলিয়ার রাজধানী কোথায়?'], ['Which subject did you always skip?', 'কোন ক্লাসটা সবসময় ফাঁকি দিতেন?']]],
+  ['eid', 'Eid', 'ঈদ', [['Who gave you your biggest salami?', 'সবচেয়ে বড় সালামি কে দিয়েছিল?'], ['Shopping or sleep on chand raat?', 'চাঁদ রাতে শপিং, না ঘুম?']]],
+];
+const topic = () => TOPICS.find((x) => x[0] === st.topic), ask = () => topic()[3][st.tq % topic()[3].length];
+const FORMATS = [
+  { id: 'vox', name: ['Vox pop episode', 'ভক্স পপ পর্ব'], line: ['Your brand presents a street quiz with Smita.', 'আপনার ব্র্যান্ডের নিবেদনে স্মিতার স্ট্রিট কুইজ।'] },
+  { id: 'sketch', name: ['Couple sketch', 'দাম্পত্য স্কেচ'], line: ['A small married-life story with Utsho, your product inside the joke.', 'উৎসের সাথে সংসারের ছোট গল্প, পণ্য থাকে মজার ভেতরেই।'] },
+  { id: 'reel', name: ['Style reel', 'স্টাইল রিল'], line: ['Fashion, beauty or lifestyle, shot around the product.', 'ফ্যাশন, বিউটি বা লাইফস্টাইল, পণ্যকে ঘিরে।'] },
+  { id: 'talk', name: ['Interview', 'সাক্ষাৎকার'], line: ['A relaxed conversation with your guest or founder.', 'আপনার অতিথি বা প্রতিষ্ঠাতার সাথে সহজ আলাপ।'] },
+];
+const fmt = (id) => FORMATS.find((f) => f.id === id), nm = (f) => t(...f.name);
+const HOSTED = [
+  { id: '7wNO4eRjpc0', name: ['Hajar Takar Proshno', 'হাজার টাকার প্রশ্ন'], sub: ['Street quiz, Deepto TV. Since December 2024', 'স্ট্রিট কুইজ, দীপ্ত টিভি। ডিসেম্বর ২০২৪ থেকে'] },
+  { id: '59SLtMxBWcA', name: ['Dhadhabazz, Eid special', 'ধাঁধাবাজ, ঈদ স্পেশাল'], sub: ['Riddle show on Bongo Boom, presented by RISE. 2026', 'ধাঁধার শো, Bongo Boom, RISE নিবেদিত। ২০২৬'] },
+  { id: 'OG8-mMhv1DQ', name: ['Study Smash', 'Study Smash'], sub: ['Campus quiz for PFEC Global. 2024', 'PFEC Global-এর ক্যাম্পাস কুইজ। ২০২৪'] },
+  { id: 'To426Dl_deo', name: ['World Cup Cricket Trivia', 'ওয়ার্ল্ড কাপ ক্রিকেট ট্রিভিয়া'], sub: ['Cricket quiz on Bongo Boom. 2023', 'ক্রিকেট কুইজ, Bongo Boom। ২০২৩'] },
+  { id: 'ANNA12gUXQo', name: ['Hello with Smita', 'Hello with Smita'], sub: ['Her own interview series, on her channel', 'নিজের চ্যানেলে তাঁর সাক্ষাৎকার সিরিজ'] },
+];
+const POSTS = [
+  { img: 'red-gown-era', k: 'glam', name: ['The red gown', 'লাল গাউন'], cap: '“Honey it’s my ERA …”', l: 3278, c: 87, on: '2025-06-05' },
+  { img: 'skit-vivo', k: 'sketch', brand: 'vivo', name: ['vivo Y500 sketch', 'vivo Y500 স্কেচ'], cap: '“তোমার গার্লফেন্ড কিংবা বউয়ের কি রাগ কমছেই না??”', l: 3079, c: 33, on: '2026-07-08' },
+  { img: 'mood-swing', k: 'glam', name: ['Mood swing', 'মুড সুইং'], cap: '“Nature’s mood swing”', l: 550, c: 4, on: '2026-12-12' },
+  { img: 'danger-is-on', k: 'glam', name: ['Before the event', 'অনুষ্ঠানের আগে'], cap: '“The danger is on”', l: 359, c: 10, on: '2026-11-27' },
+  { img: 'award-honda', k: 'award', name: ['Award night', 'অ্যাওয়ার্ড নাইট'], cap: '“hard work, honesty, and merit never go in vain.”', l: 352, c: 25, on: '2026-01-08' },
+  { img: 'utsho-abdar', k: 'sketch', name: ['Utsho’s requests', 'উৎসের আবদার'], cap: '“উৎসের কিছু কিছু আবদারে আমি খুব বিপদে পরি।”', l: 341, c: 7, on: '2026-12-04' },
+  { img: 'skit-punishment', k: 'sketch', name: ['The punishment', 'শাস্তি'], cap: '“তোমরা যারা এরকম করো , তোমাদের এমন শাস্তিই হওয়া উচিত,,বুঝছো??”', l: 330, c: 7, on: '2026-12-09' },
+  { img: 'pran-the-end', k: 'brand', brand: 'PRAN Milk', name: ['PRAN Milk finale', 'প্রাণ মিল্ক ফিনালে'], cap: '“অবশেষে THE END” প্রাণ মিল্ক খাঁটি খামারি সম্মাননা ২০২৬', l: 264, c: 6, on: '2026-12-07' },
+  { img: 'pran-vote', k: 'brand', brand: 'PRAN Milk', name: ['PRAN Milk vote', 'প্রাণ মিল্ক ভোট'], cap: '“চলেন না প্রদীপ দাদাকে প্রাণ মিল্ক খাঁটি খামারির, ২০২৬ এর বিজয়ী করে দেই”', l: 191, c: 9, on: '2026-11-29' },
+  { img: 'achievements', k: 'award', name: ['Another trophy', 'আরেকটি ট্রফি'], cap: '“Achievements unlocked”', l: 154, c: 11, on: '2026-11-25' },
+  { img: 'throne-mastercard', k: 'brand', brand: 'Mastercard', name: ['Mastercard, Chattogram', 'মাস্টারকার্ড, চট্টগ্রাম'], cap: '“ফাইনালি, চট্টগ্রামে পরিবার আর বন্ধুদের সাথে ভালো সময় কাটানোর জায়গা।”', l: 64, c: 3, on: '2026-12-13' },
+  { img: 'splayd', k: 'brand', brand: 'SPLAYD', name: ['SPLAYD 12.12 sale', 'SPLAYD ১২.১২ সেল'], cap: '“Oh my god SPLAYD is giving flat 50% discounts on their sneakers”', l: 64, c: 5, on: '2026-12-12' },
+];
+const KINDS = [['all', 'Everything', 'সব'], ['sketch', 'With Utsho', 'উৎসের সাথে'], ['glam', 'Style', 'স্টাইল'], ['brand', 'For brands', 'ব্র্যান্ডের জন্য'], ['award', 'Awards', 'অ্যাওয়ার্ড']];
+const BRANDS = [[['Phones', 'ফোন'], ['vivo', 'OPPO', 'TECNO']], [['Telecom and payments', 'টেলিকম ও পেমেন্ট'], ['Robi', 'Mastercard']], [['Food and drink', 'খাবার ও পানীয়'], ['Coca-Cola', 'PRAN Milk']], [['Show sponsors', 'শো স্পনসর'], ['Oasis Outfit', 'Tiptop Mart', 'PFEC Global', 'RISE']], [['Cars, shopping, beauty', 'গাড়ি, কেনাকাটা, বিউটি'], ['BYD', 'SPLAYD', 'Porcelaina', 'Bioxin']]];
+const WHEN = [['This month', 'এই মাসে'], ['Next month', 'আগামী মাসে'], ['In 2 to 3 months', '২ থেকে ৩ মাসের মধ্যে'], ['Flexible', 'সময় নমনীয়']];
+const MONTHS = [['Jan', 'জানুয়ারি'], ['Feb', 'ফেব্রুয়ারি'], ['Mar', 'মার্চ'], ['Apr', 'এপ্রিল'], ['May', 'মে'], ['Jun', 'জুন'], ['Jul', 'জুলাই'], ['Aug', 'আগস্ট'], ['Sep', 'সেপ্টেম্বর'], ['Oct', 'অক্টোবর'], ['Nov', 'নভেম্বর'], ['Dec', 'ডিসেম্বর']];
+const date = (s) => { const [y, m, x] = s.split('-'); return `${d(+x)} ${t(...MONTHS[m - 1])} ${d(y)}`; };
+const picks = () => POSTS.filter((p) => st.kind === 'all' || p.k === st.kind || (st.kind === 'brand' && p.brand)).sort((a, b) => (st.sort === 'new' ? b.on.localeCompare(a.on) : b.l - a.l));
 
-  // Reveal on scroll
-  const els = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold: .12});
-    els.forEach(el => io.observe(el));
-  } else els.forEach(el => el.classList.add('in'));
+/* furniture */
+const CHAIR = `<svg viewBox="0 0 220 226" aria-hidden="true"><ellipse cx="110" cy="220" rx="96" ry="7" fill="var(--shadow)"/><path d="M46 196l-6 24h12l6-24zM174 196l6 24h-12l-6-24z" fill="var(--wood2)"/><path d="M36 150V72C36 30 66 20 84 16c10-2 16-12 26-12s16 10 26 12c18 4 48 14 48 56v78z" fill="var(--wood)"/><path d="M45 150V74c0-34 24-42 42-46 10-2 15-9 23-9s13 7 23 9c18 4 42 12 42 46v76z" fill="var(--rose1)"/><g fill="var(--rose2)" opacity=".7"><circle cx="82" cy="62" r="3"/><circle cx="110" cy="62" r="3"/><circle cx="138" cy="62" r="3"/><circle cx="68" cy="84" r="3"/><circle cx="96" cy="84" r="3"/><circle cx="124" cy="84" r="3"/><circle cx="152" cy="84" r="3"/><circle cx="82" cy="106" r="3"/><circle cx="110" cy="106" r="3"/><circle cx="138" cy="106" r="3"/></g><rect x="46" y="128" width="128" height="40" rx="15" fill="var(--rose1)"/><path d="M60 128h100a14 14 0 0 1 14 14v4H46v-4a14 14 0 0 1 14-14z" fill="#fff" opacity=".14"/><rect x="34" y="160" width="152" height="38" rx="9" fill="var(--rose2)"/><rect x="16" y="104" width="38" height="94" rx="18" fill="var(--rose2)"/><rect x="166" y="104" width="38" height="94" rx="18" fill="var(--rose2)"/><rect x="21" y="109" width="28" height="22" rx="11" fill="var(--rose1)"/><rect x="171" y="109" width="28" height="22" rx="11" fill="var(--rose1)"/></svg>`;
+const LOUV = (x) => `<rect x="${x}" y="56" width="50" height="226" rx="3" fill="var(--shut)"/>${Array.from({ length: 19 }, (_, i) => `<path d="M${x + 7} ${67 + i * 11 + (i > 9 ? 6 : 0)}h36" stroke="var(--shut2)" stroke-width="3.4"/>`).join('')}`;
+const FROND = (x, y, r, k, c) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})" fill="${c}"><path d="M0 0C22-6 50-6 78 6 52 2 24 4 0 5z"/>${Array.from({ length: 9 }, (_, i) => `<path d="M${8 + i * 7} ${-1 + i * .3}q${7 - i * .4} ${10 + i} ${2 - i * .3} ${30 - i * 1.6}q-6-14-7-${29 - i * 1.5}zM${8 + i * 7} ${i * .3}q9-${8 + i * .3} ${15 - i * .5}-${20 - i}q-13 2-19 ${20 - i}z"/>`).join('')}</g>`;
+const WINDOW = `<svg viewBox="0 0 260 300" aria-hidden="true"><defs><clipPath id="arch"><path d="M56 282V98a74 74 0 0 1 148 0v184z"/></clipPath></defs>${LOUV(0)}${LOUV(210)}<path d="M50 288V98a80 80 0 0 1 160 0v190z" fill="var(--trim)"/><g clip-path="url(#arch)"><rect x="50" y="10" width="160" height="280" fill="var(--sky)"/><circle cx="172" cy="78" r="17" fill="var(--moon)"/><path d="M50 214c28-26 54-20 80-8 28 12 52 2 80-10v90H50z" fill="var(--hill)"/><path d="M92 290c4-54 2-88-8-122h7c12 34 15 70 13 122z" fill="var(--wood)"/>${FROND(88, 168, -34, 1.05, 'var(--palm)')}${FROND(88, 168, 10, 1, 'var(--palm2)')}${FROND(88, 168, 58, .8, 'var(--palm)')}${FROND(88, 168, -92, .8, 'var(--palm2)')}${FROND(88, 168, 196, .7, 'var(--palm)')}<path d="M150 290c-4-34 10-56 34-62-4 22-10 44-14 62zM176 290c0-26 14-44 34-46v46zM60 290c-6-24-4-40 4-54 12 14 18 34 16 54z" fill="var(--palm)"/></g><path d="M130 24v260M56 150h148M56 98h148" stroke="var(--trim)" stroke-width="5"/><rect x="40" y="280" width="180" height="13" rx="3" fill="var(--trim)"/><path d="M40 293h180" stroke="var(--line)" stroke-width="2"/></svg>`;
+const PEND = `<svg viewBox="0 0 110 190" aria-hidden="true"><path class="cord" d="M55-400v401" stroke="var(--wood2)" stroke-width="2.5"/><path d="M55 0v104" stroke="var(--wood2)" stroke-width="2.5"/><path d="M42 104h26l4 12H38z" fill="var(--wood2)"/><path d="M38 114h34c22 8 34 28 36 56H2c2-28 14-48 36-56z" fill="var(--shade)"/><path d="M10 146h90M5 160h100M22 130h66M55 114v56M44 114c-14 14-20 32-22 56M66 114c14 14 20 32 22 56" stroke="var(--wood)" stroke-width="1.6" fill="none" opacity=".7"/><rect y="168" width="110" height="5" rx="2.5" fill="var(--wood)"/><path d="M46 173a9 9 0 0 0 18 0z" fill="var(--gold)"/></svg>`;
+const TRI = `<svg viewBox="0 0 110 262" aria-hidden="true"><ellipse cx="55" cy="256" rx="48" ry="5" fill="var(--shadow)"/><path d="M55 116v52M55 160L16 256M55 160l39 96M55 160v94" stroke="var(--wood2)" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="55" cy="58" r="47" fill="none" stroke="var(--shade)" stroke-width="13"/><circle cx="55" cy="58" r="54" fill="none" stroke="var(--line)" stroke-width="2"/><rect x="36" y="22" width="38" height="72" rx="6" fill="#22302b"/><rect x="39.500" y="27" width="31" height="62" rx="3" fill="var(--rose1)"/><path d="M49 48l14 9-14 9z" fill="#fff"/><path d="M55 94v24" stroke="var(--wood2)" stroke-width="5"/></svg>`;
+const MIC = `<svg viewBox="0 0 70 270" aria-hidden="true"><ellipse cx="35" cy="263" rx="33" ry="5" fill="var(--shadow)"/><path d="M4 260c0-8 14-12 31-12s31 4 31 12z" fill="var(--wood2)"/><rect x="32.500" y="112" width="5" height="140" fill="var(--wood2)"/><path d="M26 62h18l-3 56H29z" fill="var(--wood2)"/><rect x="19" y="59" width="32" height="26" rx="3" fill="var(--shut2)"/><path d="M35 65c4 5 4 9 0 13-4-4-4-8 0-13z" fill="#fff"/><rect x="15" y="2" width="40" height="58" rx="20" fill="var(--rose2)"/><path d="M22 14c3-5 8-7 13-7" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".3"/></svg>`;
+const TABLE = `<svg viewBox="0 0 260 130" aria-hidden="true"><ellipse cx="130" cy="126" rx="124" ry="6" fill="var(--shadow)"/><path d="M26 104l-6 22h9l8-22zM234 104l6 22h-9l-8-22z" fill="var(--wood2)"/><rect x="8" y="8" width="244" height="98" rx="4" fill="var(--wood)"/><rect width="260" height="11" rx="3" fill="var(--wood2)"/><rect x="20" y="22" width="104" height="74" rx="3" fill="none" stroke="var(--wood2)" stroke-width="2.5"/><rect x="136" y="22" width="104" height="74" rx="3" fill="none" stroke="var(--wood2)" stroke-width="2.5"/><circle cx="114" cy="60" r="4" fill="var(--gold)"/><circle cx="146" cy="60" r="4" fill="var(--gold)"/></svg>`;
+const ORCH = `<svg viewBox="0 0 60 110" aria-hidden="true"><path d="M30 82C28 56 34 34 50 16M30 82C26 60 18 46 10 38" stroke="var(--palm)" stroke-width="2.500" fill="none"/><path d="M30 84C18 74 8 74 2 80c10 8 20 8 28 4zM30 84c10-12 20-14 28-8-8 10-18 12-28 8z" fill="var(--palm)"/><g fill="var(--rose1)"><path d="M50 8c4 4 4 7 0 9-4-2-4-5 0-9zM42 15c5-1 8 0 8 3-3 3-6 2-8-3zM58 15c-5-1-8 0-8 3 3 3 6 2 8-3zM45 25c0-4 2-6 5-6s5 2 5 6c-4 1-6 1-10 0zM40 30c4 3 5 6 2 9-4-1-5-4-2-9zM33 38c4-2 7-1 8 2-2 3-5 3-8-2zM48 40c-4-3-7-3-7 0 1 3 4 3 7 0zM10 28c4 4 4 7 0 9-4-2-4-5 0-9zM2 35c5-1 8 0 8 3-3 3-6 2-8-3zM18 35c-5-1-8 0-8 3 3 3 6 2 8-3z"/></g><path d="M16 84h28l-4 26H20z" fill="var(--trim)"/><path d="M17 91h26" stroke="var(--shut)" stroke-width="3"/></svg>`;
+const CUP = `<svg viewBox="0 0 60 100" aria-hidden="true"><rect x="12" y="84" width="36" height="16" rx="2" fill="var(--wood2)"/><rect x="18" y="76" width="24" height="9" rx="2" fill="#4a3f36"/><path d="M31 2C54 22 46 36 34 48c-9 9-8 18 2 28H24C10 62 12 50 24 38 34 28 37 16 31 2z" fill="var(--gold)"/><path d="M31 2c10 16 4 28-6 38-10 10-11 22-1 36C13 60 16 50 27 40 37 30 38 16 31 2z" fill="#fff" opacity=".28"/></svg>`;
+const PHONE = `<svg viewBox="0 0 90 58" aria-hidden="true"><path d="M22 20h46l14 30a6 6 0 0 1-6 8H14a6 6 0 0 1-6-8z" fill="var(--shut)"/><circle cx="45" cy="39" r="12" fill="var(--shade)"/><circle cx="45" cy="39" r="5" fill="var(--shut2)"/><path d="M4 20C2 6 20 2 45 2s43 4 41 18c-1 5-18 5-19 0-1-6-8-6-22-6s-21 0-22 6c-1 5-18 5-19 0z" fill="var(--shut2)"/></svg>`;
+const ARROW = '<svg width="13" height="15" viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0l13 7.5L0 15z" fill="currentColor"/></svg>';
+
+const hello = () => { const h = new Date().getHours(); return h < 5 || h >= 18 ? t('Good evening. Come in.', 'শুভ সন্ধ্যা। ভেতরে আসুন।') : h < 12 ? t('Good morning. Come in.', 'শুভ সকাল। ভেতরে আসুন।') : t('Good afternoon. Come in.', 'শুভ অপরাহ্ন। ভেতরে আসুন।'); };
+const views = (v) => `${big(v)} ${t('views', 'ভিউ')}`;
+const player = (id, name) => `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${E(name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+const lampText = () => (st.light === 'day' ? t('Dim the lights', 'আলো কমান') : t('Lights up', 'আলো বাড়ান'));
+
+/* parts that change on their own */
+const tvView = () => {
+  const l = eps(), e = l[st.ep];
+  return `<div><div class="set"><div class="screen">${st.playing ? player(e.id, t(...e.name)) : `<img src="/smita-samples/assets/vox/${e.id}.jpg" alt=""><button class="play" type="button" data-play><span>${ARROW}${t('Play here', 'এখানে দেখুন')}</span></button>`}</div></div>
+<div class="now"><h4>${t(...e.name)}</h4><a href="https://www.youtube.com/watch?v=${e.id}" ${ext}>${t('Open on YouTube', 'ইউটিউবে দেখুন')}</a></div><p class="m">${t(...e.of)} · ${views(e.v)}</p></div>
+<ol class="chan">${l.map((x, i) => `<li><button type="button" data-ep="${i}" aria-pressed="${i === st.ep}"><b>${t(...x.name)}</b><small>${t(...x.of)}</small><span>${big(x.v)}</span><em aria-hidden="true"><u style="width:${Math.max(2, (x.v / EPS[0].v) * 100)}%"></u></em></button></li>`).join('')}</ol>`;
+};
+const turnView = () => {
+  if (st.q >= TURN.length) {
+    const line = st.right === TURN.length ? t('A perfect round.', 'সব ঠিক!') : st.right >= 3 ? t('A good round.', 'ভালো খেলেছেন।') : t('The street is a tough place.', 'রাস্তার কুইজ সহজ না।');
+    return `<p class="m">${t('Your score', 'আপনার স্কোর')}</p><p class="serif" id="turn-q" tabindex="-1">${t(`${st.right} out of ${TURN.length}. ${line}`, `${d(TURN.length)}টির মধ্যে ${d(st.right)}টি ঠিক। ${line}`)}</p><p class="m" style="margin-top:12px">${t('The next question could come from your brand.', 'পরের প্রশ্নটা হতে পারে আপনার ব্র্যান্ডের।')}</p><div class="acts"><a class="btn" href="#make">${t('Make an episode', 'একটা পর্ব বানান')}</a><button class="btn q" type="button" data-again>${t('Play again', 'আবার খেলুন')}</button></div>`;
+  }
+  const q = TURN[st.q], done = st.pick >= 0, ok = st.pick === q.ok;
+  return `<p class="m">${t(`Question ${st.q + 1} of ${TURN.length}`, `প্রশ্ন ${d(st.q + 1)} / ${d(TURN.length)}`)}</p><p class="serif" id="turn-q" tabindex="-1">${t(...q.q)}</p><div class="opts">${q.a.map((a, i) => `<button type="button" data-a="${i}"${done ? ` disabled class="${i === q.ok ? 'yes' : i === st.pick ? 'no' : ''}"` : ''}>${t(...a)}${done && i === q.ok ? `<span>${t('Correct', 'সঠিক')}</span>` : done && i === st.pick ? `<span>${t('Your answer', 'আপনার উত্তর')}</span>` : ''}</button>`).join('')}</div>${done ? `<p role="status" style="margin-top:16px;font-weight:600" id="turn-r" tabindex="-1">${ok ? t('Right. Now see what people on the street said.', 'ঠিক! এবার দেখুন রাস্তার মানুষ কী বলেছে।') : t('Not quite. You are not the only one.', 'হলো না। তবে আপনি একা নন।')}</p><div class="acts" style="margin-top:14px"><button class="btn" type="button" data-next>${st.q + 1 < TURN.length ? t('Next question', 'পরের প্রশ্ন') : t('See my score', 'স্কোর দেখুন')}</button><button class="btn q" type="button" data-watch="${q.ep}">${ARROW}${t('Watch the episode', 'পর্বটা দেখুন')}</button></div>` : `<div class="dots" aria-hidden="true">${TURN.map((_, i) => `<b class="${i <= st.q ? 'on' : ''}"></b>`).join('')}</div>`}`;
+};
+const FIRST = 8;
+const wallView = () => picks().slice(0, st.all ? 99 : FIRST).map((p) => `<li><button type="button" data-post="${p.img}"><span class="frame"><img src="/smita-samples/assets/${p.img}.jpg" alt="" loading="lazy"></span><h4>${t(...p.name)}</h4><small>${date(p.on)}</small></button></li>`).join('');
+const moreView = () => (!st.all && picks().length > FIRST ? `<button class="btn q" type="button" data-all>${t(`Show all ${picks().length}`, `সব ${d(picks().length)}টি দেখুন`)}</button>` : '');
+const epView = () => `<img src="/smita-samples/assets/vox/${st.topic === 'study' ? 'UvITvCoQS6E' : st.topic === 'eid' || st.topic === 'phone' ? 'f6vy-gccDmY' : '9Z9_VCcMI1g'}.jpg" alt=""><div><b>${t(`${E(st.brief.brand.trim() || 'Your brand')} presents`, `${E(st.brief.brand.trim() || 'আপনার ব্র্যান্ড')} নিবেদিত`)}</b><p class="serif">${t(...ask())}<small>${t('A vox pop with Smita. Sample question.', 'স্মিতার সাথে ভক্স পপ। নমুনা প্রশ্ন।')}</small></p></div>`;
+const rows = () => {
+  const b = st.brief, host = b.side === 'host';
+  return [[t('For', 'কাজ'), host ? t('Hosting an event', 'ইভেন্ট উপস্থাপনা') : t('Content', 'কনটেন্ট')], [t('Brand', 'ব্র্যান্ড'), b.brand], ...(host ? [[t('Event', 'ইভেন্ট'), b.event], [t('Date', 'তারিখ'), b.date && date(b.date)], [t('Place', 'স্থান'), b.place]] : [[t('Format', 'ধরন'), b.formats.map((x) => nm(fmt(x))).join(', ')], [t('Product', 'পণ্য'), b.product], [t('When', 'কবে'), b.when !== '' ? t(...WHEN[b.when]) : '']]), [t('Note', 'নোট'), b.note], [t('From', 'প্রেরক'), b.name]];
+};
+const briefText = () => [t('Hi Smita, a brief for you:', 'স্মিতা, আপনার জন্য একটি ব্রিফ:'), ...rows().filter((r) => r[1]).map((r) => r.join(': '))].join('\n');
+const cueView = () => rows().map(([k, v]) => `<div><dt>${k}</dt><dd class="${v ? '' : 'no'}">${v ? E(v) : t('Not filled yet', 'এখনো খালি')}</dd></div>`).join('');
+const field = (k, l, x = '') => `<label>${l}<input id="f-${k}" name="${k}" value="${E(st.brief[k])}" ${x}></label>`;
+const formView = () => {
+  const b = st.brief, host = b.side === 'host';
+  return `<fieldset class="full"><legend>${t('I would like Smita for', 'স্মিতাকে চাই')}</legend><div class="row">${[['content', 'Content', 'কনটেন্টের জন্য'], ['host', 'Hosting an event', 'ইভেন্ট উপস্থাপনায়']].map(([k, a, z]) => `<button class="chip" type="button" data-side="${k}" aria-pressed="${b.side === k}">${t(a, z)}</button>`).join('')}</div></fieldset>
+${field('name', t('Your name', 'আপনার নাম'), 'autocomplete="name"')}${field('brand', t('Brand or organiser', 'ব্র্যান্ড বা আয়োজক'), 'autocomplete="organization"')}
+${host ? `${field('event', t('Event', 'ইভেন্ট'))}${field('date', t('Date', 'তারিখ'), 'type="date"')}<label class="full">${t('Place', 'স্থান')}<input id="f-place" name="place" value="${E(b.place)}"></label>` : `<fieldset class="full"><legend>${t('Format', 'ধরন')}</legend><div class="row" id="chips">${chips()}</div></fieldset>${field('product', t('Product', 'পণ্য'))}<label>${t('When', 'কবে')}<select id="f-when" name="when"><option value="">${t('Choose', 'বেছে নিন')}</option>${WHEN.map((x, i) => `<option value="${i}"${String(b.when) === String(i) ? ' selected' : ''}>${t(...x)}</option>`).join('')}</select></label>`}
+<label class="full">${t('Anything else', 'আর কিছু')}<textarea id="f-note" name="note">${E(b.note)}</textarea></label>`;
+};
+const chips = () => FORMATS.map((f) => `<button class="chip" type="button" data-fmt="${f.id}" aria-pressed="${st.brief.formats.includes(f.id)}">${nm(f)}</button>`).join('');
+const buttons = (list, key, on) => list.map(([k, a, z]) => `<button class="chip" type="button" data-${key}="${k}" aria-pressed="${on === k}">${t(a, z)}</button>`).join('');
+const sigItem = (attr, src, name, text, strong) => `<li><button type="button" ${attr}><span class="frame"><img src="/smita-samples/assets/${src}.jpg" alt="" loading="lazy"></span><h4>${name}</h4><p>${text}</p><strong>${strong}</strong></button></li>`;
+
+const render = () => {
+  document.documentElement.lang = st.lang;
+  document.documentElement.dataset.light = st.light;
+  $('#app').innerHTML = `
+<header class="bar"><div class="w"><a class="me serif" href="#top">${t('Smita Chowdhury', 'স্মিতা চৌধুরী')}</a>
+<nav aria-label="${t('Sections', 'বিভাগ')}"><a href="#vox">${t('Vox pops', 'ভক্স পপ')}</a><a href="#only">${t('Her content', 'কনটেন্ট')}</a><a href="#why">${t('Her algorithm', 'অ্যালগরিদম')}</a><a href="#host">${t('MC and host', 'এমসি ও হোস্ট')}</a><a href="#awards">${t('Awards', 'অ্যাওয়ার্ড')}</a></nav>
+<button class="sq" type="button" id="lang" lang="${t('bn', 'en')}" aria-label="${t('বাংলায় দেখুন', 'View in English')}">${t('বাং', 'EN')}</button><a class="btn" href="#brief">${t('Book Smita', 'বুক করুন')}</a></div></header>
+<main id="top">
+<section class="hero"><div class="floor"><div class="tiles"></div></div><div class="w">
+<div class="hello"><p class="m">${hello()}</p><h1>${t('Smita Chowdhury', 'স্মিতা চৌধুরী')}</h1><p class="lead">${t('She asks the street one simple question. The answer gets a million views.', 'রাস্তায় তিনি সহজ একটা প্রশ্ন করেন। সেই উত্তরের ভিউ ছাড়ায় ১২ লাখ।')}</p>
+<div class="sides"><a href="#creator"><b class="serif">${t('Content creator', 'কনটেন্ট ক্রিয়েটর')}</b><span>${t('Vox pops, sketches with Utsho, style', 'ভক্স পপ, উৎসের সাথে স্কেচ, স্টাইল')}</span></a><a href="#host"><b class="serif">${t('MC and host', 'এমসি ও হোস্ট')}</b><span>${t('TV quiz shows, live shows, corporate events', 'টিভি কুইজ শো, লাইভ শো, করপোরেট ইভেন্ট')}</span></a></div>
+<dl class="nums"><div><dt class="serif">${t('2M', '২০ লাখ')}</dt><dd>${t('followers, all platforms*', 'অনুসারী, সব প্ল্যাটফর্মে*')}</dd></div><div><dt class="serif">${big(EPS[0].v)}</dt><dd>${t('views, one vox pop', 'ভিউ, এক ভক্স পপে')}</dd></div><div><dt class="serif">${t('144K', '১৪৪ হাজার')}</dt><dd>${t('on Instagram', 'ইনস্টাগ্রামে')}</dd></div></dl>
+<p class="m s" style="margin-top:12px">${t('*About 2 million, reported by Risingbd, April 2026.', '*প্রায় ২০ লাখ, রাইজিংবিডির প্রতিবেদন, এপ্রিল ২০২৬।')}</p></div>
+<div class="scene"><span class="glow"></span><span class="win">${WINDOW}</span>
+<button class="frame f1" type="button" data-post="red-gown-era" aria-label="${t('Open: the red gown', 'দেখুন: লাল গাউন')}"><img src="/smita-samples/assets/red-gown-era.jpg" alt=""></button>
+<button class="frame sqr f2" type="button" data-post="skit-punishment" aria-label="${t('Open: a sketch with Utsho', 'দেখুন: উৎসের সাথে স্কেচ')}"><img src="/smita-samples/assets/skit-punishment.jpg" alt=""></button>
+<button class="frame sqr f3" type="button" data-post="award-honda" aria-label="${t('Open: award night', 'দেখুন: অ্যাওয়ার্ড নাইট')}"><img src="/smita-samples/assets/award-honda.jpg" alt=""></button>
+<button class="pend" type="button" data-lamp aria-pressed="${st.light === 'evening'}" aria-label="${lampText()}">${PEND}<i class="dn">${lampText()}</i></button>
+<a class="tri" href="#only">${TRI}<i class="up">${t('Content', 'কনটেন্ট')}</i></a>
+<a class="chair" href="#host">${CHAIR}<i class="up">${t('Host’s chair', 'হোস্টের আসন')}</i></a>
+<a class="mic" href="#vox">${MIC}<i class="up">${t('Vox pops', 'ভক্স পপ')}</i></a>
+<span class="table">${TABLE}</span><span class="orch">${ORCH}</span>
+<a class="cup" href="#awards">${CUP}<i class="up">${t('Awards', 'পুরস্কার')}</i></a>
+<a class="phone" href="#brief">${PHONE}<i class="up">${t('Book', 'বুকিং')}</i></a>
+</div></div></section>
+
+<section id="creator" class="part"><div class="w"><div><h2>${t('Content creator', 'কনটেন্ট ক্রিয়েটর')}</h2><p>${t('Smita is best known for her vox pops: a mic, a simple question and whoever is walking by. At home she turns married life with Utsho into short sketches, and she never misses a good entrance.', 'স্মিতাকে সবাই সবচেয়ে বেশি চেনে তাঁর ভক্স পপে: হাতে মাইক, সহজ একটা প্রশ্ন, আর পথচলতি মানুষ। ঘরে উৎসের সাথে সংসারের গল্প হয়ে যায় ছোট স্কেচ, আর সাজগোজে তিনি বরাবরই জমকালো।')}</p><div class="row"><a class="chip" href="#vox">${t('Popular vox pops', 'জনপ্রিয় ভক্স পপ')}</a><a class="chip" href="#only">${t('Only from Smita', 'শুধু স্মিতার')}</a><a class="chip" href="#why">${t('Her algorithm', 'তাঁর অ্যালগরিদম')}</a></div></div>
+<span class="frame wide"><img src="/smita-samples/assets/vox/BXAIjzN3AEQ.jpg" alt="${t('Smita laughing with students during a street quiz', 'স্ট্রিট কুইজে মানুষের সাথে স্মিতা')}" width="960" height="540"></span></div></section>
+
+<section id="vox"><div class="w"><div class="head"><h3>${t('Her most popular vox pops', 'তাঁর জনপ্রিয় ভক্স পপ')}</h3><p>${t(`Pick one and it plays on the TV. These ${EPS.length} episodes have ${big(TOTAL)} views between them.`, `একটা বেছে নিন, টিভিতেই চলবে। এই ${d(EPS.length)}টি পর্বে মোট ভিউ ${big(TOTAL)}।`)}</p></div>
+<div class="row" id="series" style="margin-bottom:22px">${buttons(SERIES, 'series', st.show)}</div><div id="tv" class="tvs">${tvView()}</div></div></section>
+
+<section id="turn" class="turn"><div class="w"><div class="who"><h3>${t('Your turn at the mic', 'এবার আপনার পালা')}</h3><p>${t('Five questions from her street quiz. How would you do?', 'তাঁর স্ট্রিট কুইজের পাঁচটি প্রশ্ন। আপনি কয়টা পারবেন?')}</p><span class="frame wide"><img src="/smita-samples/assets/vox/9Z9_VCcMI1g.jpg" alt="${t('Smita holding a mic at a park', 'পার্কে মাইক হাতে স্মিতা')}" width="960" height="540" loading="lazy"></span></div><div class="say" id="say">${turnView()}</div></div></section>
+
+<section id="only"><div class="w"><div class="head"><h3>${t('Only from Smita', 'শুধু স্মিতার')}</h3><p>${t('Three things people come back to her for.', 'যে তিনটি জিনিসের জন্য মানুষ বারবার ফিরে আসে।')}</p></div>
+<ul class="sig">${sigItem('data-post="skit-vivo"', 'skit-punishment', t('Life with Utsho', 'উৎসের সাথে সংসার'), t('Small fights, silly demands and a punchline. The product sits inside the joke.', 'ছোট ঝগড়া, আজব আবদার আর শেষে মজা। পণ্য থাকে গল্পের ভেতরেই।'), t('3,079 likes on her vivo sketch', 'vivo স্কেচে ৩,০৭৯ লাইক'))}${sigItem('data-post="red-gown-era"', 'red-gown-era', t('One look, one line', 'এক সাজ, এক লাইন'), t('A big outfit and a very short caption: “Honey it’s my ERA …”', 'জমকালো সাজ আর ছোট্ট ক্যাপশন: “Honey it’s my ERA …”'), t('3,278 likes on the red gown', 'লাল গাউনে ৩,২৭৮ লাইক'))}${sigItem('data-watch="f6vy-gccDmY"', 'vox/f6vy-gccDmY', 'Bold by Smita', t('Her own street quiz, in shopping malls during the 2023 World Cup.', 'তাঁর নিজের স্ট্রিট কুইজ, ২০২৩ বিশ্বকাপে শপিং মলে মলে।'), t('153K views on episode 4', 'পর্ব ৪-এ ১.৫ লাখ ভিউ'))}</ul>
+<div class="tools"><div class="row" id="kinds">${buttons(KINDS, 'kind', st.kind)}</div><div class="row" id="sorts">${buttons([['new', 'Newest', 'নতুন আগে'], ['liked', 'Most liked', 'বেশি লাইক']], 'sort', st.sort)}</div></div>
+<ul class="hang" id="hang">${wallView()}</ul><div class="more" id="more">${moreView()}</div></div></section>
+
+<section id="why" class="why"><div class="w"><div class="head"><h3>${t('Her algorithm: why people watch', 'তাঁর অ্যালগরিদম: মানুষ কেন দেখে')}</h3><p>${t('Her biggest episodes follow the same four steps.', 'তাঁর সবচেয়ে বড় পর্বগুলো একই চার ধাপে চলে।')}</p></div>
+<ol class="beats"><li><h4>${t('A question everyone knows', 'যে প্রশ্ন সবাই জানে')}</h4><p>${t('“What is our national fruit?” Viewers answer in their heads before the guest does.', '“আমাদের জাতীয় ফল কী?” অতিথির আগেই দর্শক মনে মনে উত্তর দেন।')}</p></li><li><h4>${t('A real person on the street', 'রাস্তার সাধারণ মানুষ')}</h4><p>${t('Parks, campuses and malls. The surprise is in what they say.', 'পার্ক, ক্যাম্পাস, শপিং মল। চমকটা থাকে তাদের উত্তরে।')}</p></li><li><h4>${t('The funniest answer is the title', 'সবচেয়ে মজার উত্তরটাই শিরোনাম')}</h4><p>${t('“He watches cricket for the heroine.” People click to see who said it.', '“নায়িকা দেখতে ক্রিকেট দেখেন উনি।” কে বলল, সেটা দেখতেই ক্লিক।')}</p></li><li><h4>${t('A prize from a brand', 'ব্র্যান্ডের পক্ষ থেকে পুরস্কার')}</h4><p>${t('Winners go home with cash or a voucher, and the sponsor’s name opens the show.', 'বিজয়ী পান টাকা বা ভাউচার, আর শো শুরু হয় স্পনসরের নামে।')}</p></li></ol>
+<div class="make" id="make"><div><h4>${t('See your brand in an episode', 'আপনার ব্র্যান্ড একটা পর্বে দেখুন')}</h4><label style="display:block;margin-top:18px">${t('Brand name', 'ব্র্যান্ডের নাম')}<input id="m-brand" maxlength="40" autocomplete="organization" value="${E(st.brief.brand)}"></label><fieldset style="margin-top:16px"><legend>${t('Topic', 'বিষয়')}</legend><div class="row" id="topics">${buttons(TOPICS, 'topic', st.topic)}</div></fieldset><div class="acts"><button class="btn" type="button" data-take>${t('Put it in my brief', 'ব্রিফে যোগ করুন')}</button><button class="btn q" type="button" data-other>${t('Another question', 'আরেকটা প্রশ্ন')}</button></div></div><div class="ep" id="ep" aria-live="polite">${epView()}</div></div>
+<dl class="facts"><div><dt class="serif">${big(EPS[0].v)}</dt><dd>${t('views on her biggest vox pop, on Deepto TV', 'ভিউ তাঁর সবচেয়ে বড় ভক্স পপে, দীপ্ত টিভিতে')}</dd></div><div><dt class="serif">${t('Every 2 days', 'প্রতি ২ দিনে')}</dt><dd>${t('a new Instagram post: 9 between 25 November and 13 December 2026', 'একটি নতুন ইনস্টাগ্রাম পোস্ট: ২৫ নভেম্বর থেকে ১৩ ডিসেম্বর ২০২৬-এ ৯টি')}</dd></div><div><dt class="serif">[${t('age, city, reach', 'বয়স, শহর, রিচ')}]</dt><dd>${t('from her Instagram Insights', 'তাঁর ইনস্টাগ্রাম ইনসাইটস থেকে বসবে')}</dd></div></dl></div></section>
+
+<section id="host" class="part" style="background:var(--wall)"><div class="w"><span class="frame wide"><img src="/smita-samples/assets/vox/UvITvCoQS6E.jpg" alt="${t('Smita presenting with a mic', 'মাইক হাতে উপস্থাপনায় স্মিতা')}" width="960" height="540" loading="lazy"></span><div><h2>${t('MC and host', 'এমসি ও হোস্ট')}</h2><p>${t('Hosting is where Smita started, more than ten years ago. She presents quiz shows on TV and online, and hosts corporate events, live shows and brand promotions.', 'উপস্থাপনা দিয়েই স্মিতার শুরু, এক যুগেরও বেশি আগে। টিভি ও অনলাইনে কুইজ শো, আর মঞ্চে করপোরেট ইভেন্ট, লাইভ শো ও ব্র্যান্ড প্রচার, সবখানেই তিনি উপস্থাপক।')}</p><div class="row"><button class="btn" type="button" data-host>${t('Ask her to host', 'উপস্থাপনায় চাই')}</button></div></div></div></section>
+
+<section style="padding-top:0"><div class="w two"><div><h3 style="margin-bottom:20px">${t('Shows she has hosted', 'যেসব শো উপস্থাপনা করেছেন')}</h3><ul class="list">${HOSTED.map((x) => `<li><img src="/smita-samples/assets/vox/${x.id}.jpg" alt="" loading="lazy"><div><h4>${t(...x.name)}</h4><p>${t(...x.sub)}</p></div><button class="chip" type="button" data-watch="${x.id}" aria-label="${t('Watch', 'দেখুন')}: ${t(...x.name)}">${t('Watch', 'দেখুন')}</button></li>`).join('')}</ul></div>
+<div class="panel"><blockquote class="serif">“Anchoring is my profession.”</blockquote><p class="m s" style="margin-top:8px">${t('Smita, on her YouTube channel', 'স্মিতা, তাঁর ইউটিউব চ্যানেলে')}</p><ul><li>${t('Corporate events', 'করপোরেট ইভেন্ট')}</li><li>${t('Brand promotions', 'ব্র্যান্ড প্রচার')}</li><li>${t('Live shows', 'লাইভ শো')}</li><li>${t('TV and online quiz shows', 'টিভি ও অনলাইন কুইজ শো')}</li></ul><p class="m s" style="margin-top:14px">${t('Stage photos and event names:', 'মঞ্চের ছবি ও ইভেন্টের নাম:')} [${t('to come', 'পরে বসবে')}]</p></div></div></section>
+
+<section id="awards" class="award"><div class="w"><span class="frame"><img src="/smita-samples/assets/award-honda.jpg" alt="${t('Smita kissing her award trophy', 'ট্রফিতে চুমু দিচ্ছেন স্মিতা')}" width="480" height="640" loading="lazy"></span><div><h3>${t('Awards', 'অ্যাওয়ার্ড')}</h3><ul><li><h4>Best Brand Promoter</h4><p class="m">Honda presents Content Creator Award 2026</p></li><li><h4>Popular Content Creator</h4><p class="m">Honda presents Content Creator Award 2026</p></li><li><h4>${t('Nominated: Best Content Creator', 'মনোনয়ন: সেরা কনটেন্ট ক্রিয়েটর')}</h4><p class="m">${t('BIFA Award 2026', 'বাইফা অ্যাওয়ার্ড ২০২৬')}</p></li></ul></div>
+<div><h3>${t('Brands', 'ব্র্যান্ড')}</h3><dl>${BRANDS.map(([k, list]) => `<div><dt>${t(...k)}</dt><dd>${list.map((x) => { const p = POSTS.find((o) => o.brand === x); return p ? `<button type="button" data-post="${p.img}">${x}</button>` : `<span>${x}</span>`; }).join('')}</dd></div>`).join('')}</dl></div></div></section>
+
+<section id="brief" class="brief"><div class="w"><div class="head"><h2>${t('Write her cue card', 'তাঁর কিউ কার্ড লিখুন')}</h2><p>${t('Fill in what you know. The card writes itself, ready to send.', 'যতটুকু জানেন লিখুন। কার্ড নিজেই তৈরি হবে, পাঠানোর জন্য প্রস্তুত।')}</p></div><div class="grid">
+<form id="f" novalidate>${formView()}</form>
+<div class="cue"><header><b class="serif">${t('For Smita', 'স্মিতার জন্য')}</b><span>${t('Cue card', 'কিউ কার্ড')}</span></header><dl id="cue">${cueView()}</dl>
+<div class="acts"><button class="btn" type="button" data-send>${t('Copy and open Instagram', 'কপি করে ইনস্টাগ্রাম খুলুন')}</button><button class="btn q" type="button" data-copy>${t('Copy only', 'শুধু কপি')}</button></div><output id="done" role="status"></output><p class="s">${t('Email', 'ইমেইল')}: [email] · ${t('WhatsApp', 'হোয়াটসঅ্যাপ')}: [number]</p><p class="s" style="margin-top:6px"><a href="/smita-samples/assets/smita-chowdhury-media-kit.pdf" download>${t('Download the one-page media kit (PDF)', 'এক পাতার মিডিয়া কিট নামান (PDF)')}</a></p></div></div></div></section>
+</main>
+<footer class="foot"><div class="tiles"></div><div class="w"><span class="serif" style="font-size:20px">${t('Smita Chowdhury', 'স্মিতা চৌধুরী')}</span><a href="${IG}" ${ext}>Instagram</a><a href="${TH}" ${ext}>Threads</a><a href="${YT}" ${ext}>YouTube</a></div></footer>
+<div class="kit" aria-hidden="true"><div class="top"><div><h1>Smita Chowdhury</h1><p style="font-size:15pt;color:#96495f">স্মিতা চৌধুরী</p><p style="margin-top:4mm;font-size:12.500pt">Content creator, MC and host from Bangladesh. Street vox pops, sketches with Utsho, TV quiz shows and live events, for more than ten years.</p></div><img src="/smita-samples/assets/red-gown-era.jpg" alt=""></div>
+<div class="n"><div><b class="serif">About 2M</b>followers, all platforms</div><div><b class="serif">1.2M</b>views, one vox pop</div><div><b class="serif">144K</b>Instagram</div><div><b class="serif">33.6K</b>Threads</div></div>
+<div class="cols"><div><h2>Content creator</h2><ul>${FORMATS.map((f) => `<li><b>${f.name[0]}</b><br><span class="m">${f.line[0]}</span></li>`).join('')}</ul><h2 style="margin-top:5mm">Popular vox pops</h2><ul>${EPS.slice(0, 4).map((e) => `<li>${e.name[0]} <span class="m" style="float:right">${e.v >= 1e6 ? cut(e.v / 1e6) + 'M' : Math.floor(e.v / 1e3) + 'K'} views</span></li>`).join('')}</ul></div><div><h2>MC and host</h2><ul>${HOSTED.map((x) => `<li><b>${x.name[0]}</b><br><span class="m">${x.sub[0]}</span></li>`).join('')}</ul><h2 style="margin-top:5mm">Awards</h2><ul><li>Best Brand Promoter</li><li>Popular Content Creator</li></ul><p class="m">Honda presents Content Creator Award 2026</p></div></div>
+<p style="margin-top:5mm"><b>Brands:</b> ${BRANDS.flatMap((x) => x[1]).join(', ')}</p>
+<div class="end">Instagram @smita_lizz &nbsp;·&nbsp; YouTube @hellowithsmita &nbsp;·&nbsp; Rates on request<br>Total followers reported by Risingbd, April 2026. Other numbers from December 2026.</div></div>`;
+};
+
+/* small updates, so nothing jumps while someone is typing */
+const press = (sel, key, val) => $$(sel + ' button').forEach((x) => x.setAttribute('aria-pressed', x.dataset[key] === val));
+const cue = () => { $('#cue').innerHTML = cueView(); $('#done').textContent = ''; };
+const form = () => { $('#f').innerHTML = formView(); cue(); };
+const hang = () => { $('#hang').innerHTML = wallView(); $('#more').innerHTML = moreView(); };
+const ep = () => { $('#ep').innerHTML = epView(); };
+const turn = (to) => { $('#say').innerHTML = turnView(); $(to).focus({ preventScroll: true }); };
+const go = (id) => $(id).scrollIntoView({ block: 'start' });
+const open = () => { if (!$('#post').open) $('#post').showModal(); };
+const openPost = (img) => {
+  const list = picks().some((p) => p.img === img) ? picks() : POSTS; st.post = list.findIndex((p) => p.img === img);
+  const p = list[st.post], g = (k) => list[(st.post + k + list.length) % list.length].img;
+  $('#post').innerHTML = `<div class="post"><img src="/smita-samples/assets/${p.img}.jpg" alt="${E(t(...p.name))}"><div><h4>${t(...p.name)}</h4><p class="cap">${E(p.cap)}</p><p class="m">${n(p.l)} ${t('likes', 'লাইক')} · ${n(p.c)} ${t('comments', 'কমেন্ট')}<br>${date(p.on)}</p><p class="m s">${t('Counts from Instagram, 14 December 2026.', 'হিসাব ইনস্টাগ্রাম থেকে, ১৪ ডিসেম্বর ২০২৬।')}</p><a href="${IG}" ${ext}>${t('See her Instagram', 'তাঁর ইনস্টাগ্রাম দেখুন')}</a>
+<div class="nav"><button class="sq" type="button" data-post="${g(-1)}" id="prev" aria-label="${t('Previous', 'আগেরটি')}">←</button><button class="sq" type="button" data-post="${g(1)}" id="next" aria-label="${t('Next', 'পরেরটি')}">→</button><button class="sq" type="button" data-close>${t('Close', 'বন্ধ')}</button></div></div></div>`;
+  open();
+};
+const openVideo = (id) => {
+  const e = EPS.find((x) => x.id === id) || HOSTED.find((x) => x.id === id);
+  $('#post').innerHTML = `<div class="vid"><div class="screen">${player(id, t(...e.name))}</div><div><h4>${t(...e.name)}</h4><button class="sq" type="button" data-close>${t('Close', 'বন্ধ')}</button></div></div>`;
+  open();
+};
+const copy = async (text) => {
+  try { await navigator.clipboard.writeText(text); return true; } catch {}
+  const a = document.createElement('textarea'); a.value = text; a.style.cssText = 'position:fixed;opacity:0'; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} a.remove(); return ok;
+};
+const send = async (out) => {
+  const b = st.brief, miss = !b.name.trim() ? 'name' : !b.brand.trim() ? 'brand' : '';
+  if (miss) { $('#done').textContent = t('Add your name and brand first.', 'আগে আপনার নাম আর ব্র্যান্ড লিখুন।'); $('#f-' + miss).focus(); return; }
+  const text = briefText(), w = out ? window.open(IG, '_blank') : null; if (w) w.opener = null;
+  const ok = await copy(text);
+  $('#done').textContent = !ok ? t('Copying is blocked here. Please select the card and copy it.', 'এখানে কপি করা যাচ্ছে না। কার্ডটি সিলেক্ট করে কপি করুন।') : out ? t('Copied. Tap Message on her profile and paste it.', 'কপি হয়েছে। তাঁর প্রোফাইলে Message চেপে পেস্ট করুন।') : t('Copied. Paste it anywhere.', 'কপি হয়েছে। যেকোনো জায়গায় পেস্ট করুন।');
+};
+
+document.addEventListener('click', (e) => {
+  if (e.target.id === 'post') $('#post').close();
+  const x = e.target.closest('button,a'); if (!x) return; const D = x.dataset, b = st.brief;
+  if (x.id === 'lang') { const y = scrollY; st.lang = t('bn', 'en'); keep.set('br-lang', st.lang); render(); scrollTo({ top: y, behavior: 'instant' }); $('#lang').focus({ preventScroll: true }); }
+  else if ('lamp' in D) { st.light = st.light === 'day' ? 'evening' : 'day'; keep.set('br-light', st.light); document.documentElement.dataset.light = st.light; x.setAttribute('aria-pressed', st.light === 'evening'); x.setAttribute('aria-label', lampText()); $('i', x).textContent = lampText(); }
+  else if (D.series) { st.show = D.series; st.ep = 0; st.playing = false; press('#series', 'series', D.series); $('#tv').innerHTML = tvView(); }
+  else if (D.ep) { st.ep = +D.ep; st.playing = false; $('#tv').innerHTML = tvView(); $(`[data-ep="${D.ep}"]`).focus({ preventScroll: true }); if (innerWidth <= 820) go('#tv'); }
+  else if ('play' in D) { st.playing = true; $('#tv').innerHTML = tvView(); }
+  else if (D.a) { st.pick = +D.a; if (st.pick === TURN[st.q].ok) st.right++; turn('#turn-r'); }
+  else if ('next' in D) { st.q++; st.pick = -1; turn('#turn-q'); }
+  else if ('again' in D) { st.q = 0; st.pick = -1; st.right = 0; turn('#turn-q'); }
+  else if (D.watch) openVideo(D.watch);
+  else if (D.kind) { st.kind = D.kind; press('#kinds', 'kind', D.kind); hang(); }
+  else if (D.sort) { st.sort = D.sort; press('#sorts', 'sort', D.sort); hang(); }
+  else if ('all' in D) { st.all = true; hang(); $$('#hang button')[FIRST].focus({ preventScroll: true }); }
+  else if (D.topic) { st.topic = D.topic; st.tq = 0; press('#topics', 'topic', D.topic); ep(); }
+  else if ('other' in D) { st.tq++; ep(); }
+  else if ('take' in D) { b.side = 'content'; if (!b.formats.includes('vox')) b.formats.push('vox'); b.note = `${t('Vox pop idea', 'ভক্স পপ আইডিয়া')}: ${t(...ask())}`; form(); go('#brief'); }
+  else if ('host' in D) { b.side = 'host'; form(); go('#brief'); }
+  else if (D.side) { b.side = D.side; form(); $(`[data-side="${D.side}"]`).focus({ preventScroll: true }); }
+  else if (D.fmt) { const l = b.formats, i = l.indexOf(D.fmt); i < 0 ? l.push(D.fmt) : l.splice(i, 1); $('#chips').innerHTML = chips(); cue(); $(`#chips [data-fmt="${D.fmt}"]`).focus({ preventScroll: true }); }
+  else if (D.post) { const id = x.id; openPost(D.post); if (id) $('#' + id)?.focus(); }
+  else if ('close' in D) $('#post').close();
+  else if ('send' in D) send(true);
+  else if ('copy' in D) send(false);
+});
+document.addEventListener('input', (e) => {
+  const x = e.target;
+  if (x.id === 'm-brand') { st.brief.brand = x.value; $('#f-brand').value = x.value; ep(); cue(); }
+  else if (x.form?.id === 'f') { st.brief[x.name] = x.value; if (x.name === 'brand') { $('#m-brand').value = x.value; ep(); } cue(); }
+});
+document.addEventListener('submit', (e) => e.preventDefault());
+document.addEventListener('keydown', (e) => { if ($('#post').open && $('#prev') && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) $(e.key === 'ArrowLeft' ? '#prev' : '#next').click(); });
+$('#post').addEventListener('close', () => { $('#post').innerHTML = ''; });
+render();
+}
 </script>
 <a class="smp-back" href="/smita-samples/">← All designs</a>
 <nav class="smp-end" aria-label="Samples"><p>Design 6 of 6 · Brand Room</p><div><a href="/smita-samples/">← All designs</a><a class="go" href="/smita-samples/soft-light/">Next: Soft Light →</a></div></nav>
